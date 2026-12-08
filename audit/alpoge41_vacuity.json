@@ -1,0 +1,445 @@
+{
+  "file_count": 41,
+  "files_with_embedded_self_checks": 12,
+  "files_with_computable_guards": 9,
+  "files_using_sinf_ssup_or_lim": 8,
+  "logHeight_divided_by_finrank_files": [
+    "AbcInequalityFields.lean",
+    "AbcInequalityRelative.lean",
+    "BombieriLangConjecture.lean",
+    "BombieriLangHeights.lean",
+    "EffectiveMordell.lean",
+    "EffectiveMordellSharp.lean",
+    "EffectiveShafarevich.lean",
+    "LangSilvermanConjecture.lean",
+    "MordellPlaneCurves.lean",
+    "SharpMordellConjecture.lean",
+    "SzpiroConjectureSharp.lean",
+    "UniformMordellCountSharp.lean"
+  ],
+  "logHeight_not_divided_by_finrank_files": [
+    "BombieriLangHypersurface.lean",
+    "EffectiveFaltings.lean",
+    "EffectiveFaltingsCosets.lean",
+    "FourTermEquation.lean",
+    "ShafarevichVarieties.lean"
+  ],
+  "height_normalization_asymmetry": true,
+  "files": [
+    {
+      "file": "AbcInequalityFields.lean",
+      "self_check_decls": [
+        "SharpInequalityAllDegrees",
+        "SharpInequalityAt",
+        "SharpInequalityFixedDegree"
+      ],
+      "computable_guards": [],
+      "unbounded_lattice_ops": [],
+      "uses_mathlib_logHeight": true,
+      "divides_logHeight_by_finrank": true
+    },
+    {
+      "file": "AbcInequalityRationals.lean",
+      "self_check_decls": [],
+      "computable_guards": [],
+      "unbounded_lattice_ops": [],
+      "uses_mathlib_logHeight": false,
+      "divides_logHeight_by_finrank": false
+    },
+    {
+      "file": "AbcInequalityRelative.lean",
+      "self_check_decls": [],
+      "computable_guards": [],
+      "unbounded_lattice_ops": [],
+      "uses_mathlib_logHeight": true,
+      "divides_logHeight_by_finrank": true
+    },
+    {
+      "file": "ArtinHolomorphy.lean",
+      "self_check_decls": [],
+      "computable_guards": [],
+      "unbounded_lattice_ops": [],
+      "uses_mathlib_logHeight": false,
+      "divides_logHeight_by_finrank": false
+    },
+    {
+      "file": "BogomolovMiyaokaYau.lean",
+      "self_check_decls": [
+        "DegreeIdentities",
+        "FibreIdentities",
+        "GlobalModel",
+        "NodeIdentities",
+        "RankEq",
+        "SectionIdentities"
+      ],
+      "computable_guards": [
+        "Computable"
+      ],
+      "unbounded_lattice_ops": [
+        "sInf"
+      ],
+      "uses_mathlib_logHeight": false,
+      "divides_logHeight_by_finrank": false
+    },
+    {
+      "file": "BombieriLangConjecture.lean",
+      "self_check_decls": [],
+      "computable_guards": [],
+      "unbounded_lattice_ops": [],
+      "uses_mathlib_logHeight": true,
+      "divides_logHeight_by_finrank": true
+    },
+    {
+      "file": "BombieriLangHeights.lean",
+      "self_check_decls": [
+        "LogFormsAreDivisorial"
+      ],
+      "computable_guards": [
+        "Partrec"
+      ],
+      "unbounded_lattice_ops": [],
+      "uses_mathlib_logHeight": true,
+      "divides_logHeight_by_finrank": true
+    },
+    {
+      "file": "BombieriLangHypersurface.lean",
+      "self_check_decls": [
+        "SizedDataExist"
+      ],
+      "computable_guards": [],
+      "unbounded_lattice_ops": [],
+      "uses_mathlib_logHeight": true,
+      "divides_logHeight_by_finrank": false
+    },
+    {
+      "file": "ClassGroupsAndFields.lean",
+      "self_check_decls": [],
+      "computable_guards": [],
+      "unbounded_lattice_ops": [],
+      "uses_mathlib_logHeight": false,
+      "divides_logHeight_by_finrank": false
+    },
+    {
+      "file": "DedekindConjecture.lean",
+      "self_check_decls": [],
+      "computable_guards": [],
+      "unbounded_lattice_ops": [],
+      "uses_mathlib_logHeight": false,
+      "divides_logHeight_by_finrank": false
+    },
+    {
+      "file": "EffectiveFaltings.lean",
+      "self_check_decls": [
+        "AdditionLawsExist"
+      ],
+      "computable_guards": [
+        "Computable"
+      ],
+      "unbounded_lattice_ops": [],
+      "uses_mathlib_logHeight": true,
+      "divides_logHeight_by_finrank": false
+    },
+    {
+      "file": "EffectiveFaltingsCosets.lean",
+      "self_check_decls": [
+        "AdditionLawsExist"
+      ],
+      "computable_guards": [
+        "Computable"
+      ],
+      "unbounded_lattice_ops": [],
+      "uses_mathlib_logHeight": true,
+      "divides_logHeight_by_finrank": false
+    },
+    {
+      "file": "EffectiveMordell.lean",
+      "self_check_decls": [],
+      "computable_guards": [],
+      "unbounded_lattice_ops": [],
+      "uses_mathlib_logHeight": true,
+      "divides_logHeight_by_finrank": true
+    },
+    {
+      "file": "EffectiveMordellSharp.lean",
+      "self_check_decls": [],
+      "computable_guards": [],
+      "unbounded_lattice_ops": [],
+      "uses_mathlib_logHeight": true,
+      "divides_logHeight_by_finrank": true
+    },
+    {
+      "file": "EffectiveRidout.lean",
+      "self_check_decls": [],
+      "computable_guards": [],
+      "unbounded_lattice_ops": [],
+      "uses_mathlib_logHeight": false,
+      "divides_logHeight_by_finrank": false
+    },
+    {
+      "file": "EffectiveRoth.lean",
+      "self_check_decls": [],
+      "computable_guards": [],
+      "unbounded_lattice_ops": [],
+      "uses_mathlib_logHeight": false,
+      "divides_logHeight_by_finrank": false
+    },
+    {
+      "file": "EffectiveShafarevich.lean",
+      "self_check_decls": [],
+      "computable_guards": [],
+      "unbounded_lattice_ops": [],
+      "uses_mathlib_logHeight": true,
+      "divides_logHeight_by_finrank": true
+    },
+    {
+      "file": "EffectiveSubspace.lean",
+      "self_check_decls": [],
+      "computable_guards": [],
+      "unbounded_lattice_ops": [],
+      "uses_mathlib_logHeight": false,
+      "divides_logHeight_by_finrank": false
+    },
+    {
+      "file": "ErdosSzemeredi.lean",
+      "self_check_decls": [],
+      "computable_guards": [],
+      "unbounded_lattice_ops": [],
+      "uses_mathlib_logHeight": false,
+      "divides_logHeight_by_finrank": false
+    },
+    {
+      "file": "ExtendedRiemannHypothesis.lean",
+      "self_check_decls": [],
+      "computable_guards": [],
+      "unbounded_lattice_ops": [],
+      "uses_mathlib_logHeight": false,
+      "divides_logHeight_by_finrank": false
+    },
+    {
+      "file": "FourTermEquation.lean",
+      "self_check_decls": [],
+      "computable_guards": [],
+      "unbounded_lattice_ops": [],
+      "uses_mathlib_logHeight": true,
+      "divides_logHeight_by_finrank": false
+    },
+    {
+      "file": "FueterPolyaConjecture.lean",
+      "self_check_decls": [],
+      "computable_guards": [],
+      "unbounded_lattice_ops": [],
+      "uses_mathlib_logHeight": false,
+      "divides_logHeight_by_finrank": false
+    },
+    {
+      "file": "FueterPolyaExplicit.lean",
+      "self_check_decls": [],
+      "computable_guards": [],
+      "unbounded_lattice_ops": [],
+      "uses_mathlib_logHeight": false,
+      "divides_logHeight_by_finrank": false
+    },
+    {
+      "file": "HeightConjecture.lean",
+      "self_check_decls": [
+        "AllVarietiesOccurInFamilies",
+        "SlopeSharp"
+      ],
+      "computable_guards": [],
+      "unbounded_lattice_ops": [
+        "sInf"
+      ],
+      "uses_mathlib_logHeight": false,
+      "divides_logHeight_by_finrank": false
+    },
+    {
+      "file": "LangSilvermanConjecture.lean",
+      "self_check_decls": [],
+      "computable_guards": [],
+      "unbounded_lattice_ops": [
+        "limUnder",
+        "sInf"
+      ],
+      "uses_mathlib_logHeight": true,
+      "divides_logHeight_by_finrank": true
+    },
+    {
+      "file": "MordellPlaneCurves.lean",
+      "self_check_decls": [],
+      "computable_guards": [],
+      "unbounded_lattice_ops": [],
+      "uses_mathlib_logHeight": true,
+      "divides_logHeight_by_finrank": true
+    },
+    {
+      "file": "PolynomialValues.lean",
+      "self_check_decls": [],
+      "computable_guards": [],
+      "unbounded_lattice_ops": [],
+      "uses_mathlib_logHeight": false,
+      "divides_logHeight_by_finrank": false
+    },
+    {
+      "file": "SerreUniformityQuestion.lean",
+      "self_check_decls": [],
+      "computable_guards": [],
+      "unbounded_lattice_ops": [],
+      "uses_mathlib_logHeight": false,
+      "divides_logHeight_by_finrank": false
+    },
+    {
+      "file": "ShafarevichVarieties.lean",
+      "self_check_decls": [],
+      "computable_guards": [
+        "Computable"
+      ],
+      "unbounded_lattice_ops": [],
+      "uses_mathlib_logHeight": true,
+      "divides_logHeight_by_finrank": false
+    },
+    {
+      "file": "SharpMordellConjecture.lean",
+      "self_check_decls": [
+        "Comparable",
+        "Complete",
+        "DiscIsPsi",
+        "FiniteBad",
+        "PsiExists",
+        "PsiFibre",
+        "SharpInequality",
+        "SharpMordell",
+        "SharpMordellAll",
+        "SharpMordellAllWith",
+        "SharpMordellDisc",
+        "SharpMordellExplicit",
+        "SharpMordellWith"
+      ],
+      "computable_guards": [
+        "Computable"
+      ],
+      "unbounded_lattice_ops": [
+        "sInf"
+      ],
+      "uses_mathlib_logHeight": true,
+      "divides_logHeight_by_finrank": true
+    },
+    {
+      "file": "SkolemPositivity.lean",
+      "self_check_decls": [
+        "ClassFormExists"
+      ],
+      "computable_guards": [
+        "Computable",
+        "Computable₂"
+      ],
+      "unbounded_lattice_ops": [],
+      "uses_mathlib_logHeight": false,
+      "divides_logHeight_by_finrank": false
+    },
+    {
+      "file": "SkolemProblem.lean",
+      "self_check_decls": [],
+      "computable_guards": [
+        "Computable",
+        "ComputablePred",
+        "Computable₂"
+      ],
+      "unbounded_lattice_ops": [],
+      "uses_mathlib_logHeight": false,
+      "divides_logHeight_by_finrank": false
+    },
+    {
+      "file": "SzpiroConjecture.lean",
+      "self_check_decls": [
+        "SzpiroFieldSharpWith",
+        "szpiroFieldSharpConst"
+      ],
+      "computable_guards": [
+        "Computable₂"
+      ],
+      "unbounded_lattice_ops": [
+        "sInf"
+      ],
+      "uses_mathlib_logHeight": false,
+      "divides_logHeight_by_finrank": false
+    },
+    {
+      "file": "SzpiroConjectureSharp.lean",
+      "self_check_decls": [
+        "GeneralisedSzpiroFieldSharpWith",
+        "JInvariantHeightFieldSharpWith",
+        "SzpiroFieldSharpWith"
+      ],
+      "computable_guards": [],
+      "unbounded_lattice_ops": [
+        "sInf"
+      ],
+      "uses_mathlib_logHeight": true,
+      "divides_logHeight_by_finrank": true
+    },
+    {
+      "file": "TorsionConjecture.lean",
+      "self_check_decls": [],
+      "computable_guards": [],
+      "unbounded_lattice_ops": [],
+      "uses_mathlib_logHeight": false,
+      "divides_logHeight_by_finrank": false
+    },
+    {
+      "file": "UniformBombieriLang.lean",
+      "self_check_decls": [],
+      "computable_guards": [],
+      "unbounded_lattice_ops": [],
+      "uses_mathlib_logHeight": false,
+      "divides_logHeight_by_finrank": false
+    },
+    {
+      "file": "UniformMordellCount.lean",
+      "self_check_decls": [],
+      "computable_guards": [],
+      "unbounded_lattice_ops": [],
+      "uses_mathlib_logHeight": false,
+      "divides_logHeight_by_finrank": false
+    },
+    {
+      "file": "UniformMordellCountSharp.lean",
+      "self_check_decls": [],
+      "computable_guards": [],
+      "unbounded_lattice_ops": [],
+      "uses_mathlib_logHeight": true,
+      "divides_logHeight_by_finrank": true
+    },
+    {
+      "file": "VojtaConjecture.lean",
+      "self_check_decls": [],
+      "computable_guards": [],
+      "unbounded_lattice_ops": [],
+      "uses_mathlib_logHeight": false,
+      "divides_logHeight_by_finrank": false
+    },
+    {
+      "file": "ZilberPinkConjecture.lean",
+      "self_check_decls": [
+        "WellDefined"
+      ],
+      "computable_guards": [],
+      "unbounded_lattice_ops": [
+        "sInf",
+        "sSup"
+      ],
+      "uses_mathlib_logHeight": false,
+      "divides_logHeight_by_finrank": false
+    },
+    {
+      "file": "ZilberPinkHeights.lean",
+      "self_check_decls": [],
+      "computable_guards": [],
+      "unbounded_lattice_ops": [
+        "sInf",
+        "sSup"
+      ],
+      "uses_mathlib_logHeight": false,
+      "divides_logHeight_by_finrank": false
+    }
+  ]
+}

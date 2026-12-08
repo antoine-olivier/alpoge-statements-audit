@@ -1,0 +1,6 @@
+'IntraBridges.I3.cutOut_to_offCosets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntraBridges.I3.cutOut_and_list_to_ackermannBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntraBridges.I3.offCosets_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntraBridges.I3.additionLaws_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntraBridges.I3.cosets_to_faltings' depends on axioms: [propext, Classical.choice, Quot.sound]
+== runner: exit=0 killed_over_2GiB=0 peak_RssAnon_kB=523832 peak_VmRSS_kB=6853244 wall_s=10.374386393 lean=Lean (version 4.34.0-rc2, x86_64-unknown-linux-gnu, commit 6a10ac8c22beadecabdbb0919c2b50214762f91d, Release)

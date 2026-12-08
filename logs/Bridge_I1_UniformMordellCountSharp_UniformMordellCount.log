@@ -1,0 +1,5 @@
+'IntraBridges.I1.ack11_le_degreeBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntraBridges.I1.genus_toSharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntraBridges.I1.count_to_uniformMordellCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntraBridges.I1.sharp_to_uniformMordellCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+== runner: exit=0 killed_over_2GiB=0 peak_RssAnon_kB=469032 peak_VmRSS_kB=6797880 wall_s=8.132916691 lean=Lean (version 4.34.0-rc2, x86_64-unknown-linux-gnu, commit 6a10ac8c22beadecabdbb0919c2b50214762f91d, Release)

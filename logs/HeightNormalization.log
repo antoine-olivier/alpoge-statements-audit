@@ -1,0 +1,34 @@
+def Height.logHeight₁.{u_1} : {K : Type u_1} → [inst : Field K] → [Height.AdmissibleAbsValues K] → K → ℝ :=
+fun {K} [Field K] [Height.AdmissibleAbsValues K] x => Real.log (Height.mulHeight₁ x)
+def Height.mulHeight₁.{u_1} : {K : Type u_1} → [inst : Field K] → [Height.AdmissibleAbsValues K] → K → ℝ :=
+fun {K} [Field K] [Height.AdmissibleAbsValues K] x =>
+  (Multiset.map (fun v => max (v x) 1) Height.AdmissibleAbsValues.archAbsVal).prod *
+    ∏ᶠ (v : ↑Height.AdmissibleAbsValues.nonarchAbsVal), max (↑v x) 1
+def Height.logHeight.{u_1, u_2} : {K : Type u_1} →
+  [inst : Field K] → [Height.AdmissibleAbsValues K] → {ι : Type u_2} → (ι → K) → ℝ :=
+fun {K} [Field K] [Height.AdmissibleAbsValues K] {ι} x => Real.log (Height.mulHeight x)
+def Height.mulHeight.{u_1, u_2} : {K : Type u_1} →
+  [inst : Field K] → [Height.AdmissibleAbsValues K] → {ι : Type u_2} → (ι → K) → ℝ :=
+fun {K} [Field K] [Height.AdmissibleAbsValues K] {ι} x =>
+  have this := Classical.propDecidable (x = 0);
+  if x = 0 then 1
+  else
+    (Multiset.map (fun v => ⨆ i, v (x i)) Height.AdmissibleAbsValues.archAbsVal).prod *
+      ∏ᶠ (v : ↑Height.AdmissibleAbsValues.nonarchAbsVal), ⨆ i, ↑v (x i)
+def Height.totalWeight.{u_1} : (K : Type u_1) → [inst : Field K] → [Height.AdmissibleAbsValues K] → ℕ :=
+fun K [Field K] [Height.AdmissibleAbsValues K] => Height.AdmissibleAbsValues.archAbsVal.card
+def NumberField.absMulHeight₁.{u_2} : {K : Type u_2} → [inst : Field K] → [CharZero K] → K → ℝ :=
+fun {K} [Field K] [CharZero K] x =>
+  if hx : IsIntegral ℚ x then Height.mulHeight₁ (IntermediateField.AdjoinSimple.gen ℚ x) ^ (↑(Module.finrank ℚ ↥ℚ⟮x⟯))⁻¹
+  else 1
+'IntraBridges.HeightNormalization.logHeight₁_natCast_eq_finrank_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntraBridges.HeightNormalization.logHeight_pair_eq_finrank_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntraBridges.HeightNormalization.finrank_quadField' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntraBridges.HeightNormalization.logHeight₁_not_absolute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntraBridges.HeightNormalization.divided_height_agrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntraBridges.HeightNormalization.divided_height_natCast' depends on axioms: [propext, Classical.choice, Quot.sound]
+== runner: exit=0 killed_over_2GiB=0 peak_RssAnon_kB=465796 peak_VmRSS_kB=6798120 wall_s=11.061938582 lean=Lean (version 4.34.0-rc2, x86_64-unknown-linux-gnu, commit 6a10ac8c22beadecabdbb0919c2b50214762f91d, Release)

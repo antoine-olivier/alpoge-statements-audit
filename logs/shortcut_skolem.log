@@ -1,0 +1,3 @@
+<stdin>:181:8: warning: declaration uses `sorry`
+'Shortcut.Skolem.exists_skolemBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shortcut.Skolem.classical_decidable_free' depends on axioms: [propext, Classical.choice, Quot.sound]

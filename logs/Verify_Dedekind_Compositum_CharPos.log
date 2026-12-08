@@ -1,0 +1,4 @@
+'DedekindConjecture.VerifyCompositum.fixedSub_sup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DedekindConjecture.VerifyCompositum.compositum_multiplicity_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

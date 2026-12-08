@@ -1,0 +1,6 @@
+'IntraBridges.I4.isTateForm_kmap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntraBridges.I4.oggValues_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntraBridges.I4.conductor_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntraBridges.I4.sharp_to_overRationals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntraBridges.I4.sharpStatement_to_overRationals' depends on axioms: [propext, Classical.choice, Quot.sound]
+== runner: exit=0 killed_over_2GiB=0 peak_RssAnon_kB=468092 peak_VmRSS_kB=6794316 wall_s=9.800937260 lean=Lean (version 4.34.0-rc2, x86_64-unknown-linux-gnu, commit 6a10ac8c22beadecabdbb0919c2b50214762f91d, Release)

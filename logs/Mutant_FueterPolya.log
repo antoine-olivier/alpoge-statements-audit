@@ -1,0 +1,7 @@
+'IntraBridges.MutantFueterPolya.mutant_a_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntraBridges.MutantFueterPolya.mutant_a_false_at_421' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntraBridges.MutantFueterPolya.collision_n3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntraBridges.MutantFueterPolya.mutant_b_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntraBridges.MutantFueterPolya.three_lt_threshold' depends on axioms: [propext, Quot.sound]
+'IntraBridges.MutantFueterPolya.statement_restricts_mutant_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+== runner: exit=0 killed_over_2GiB=0 peak_RssAnon_kB=440820 peak_VmRSS_kB=6765468 wall_s=4.142688988 lean=Lean (version 4.34.0-rc2, x86_64-unknown-linux-gnu, commit 6a10ac8c22beadecabdbb0919c2b50214762f91d, Release)

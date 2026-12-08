@@ -1,0 +1,3 @@
+'IntraBridges.I6.withForms_sizedData_to_bombieriLang' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntraBridges.I6.statement_to_bombieriLang' depends on axioms: [propext, Classical.choice, Quot.sound]
+== runner: exit=0 killed_over_2GiB=0 peak_RssAnon_kB=512728 peak_VmRSS_kB=6846600 wall_s=6.760328627 lean=Lean (version 4.34.0-rc2, x86_64-unknown-linux-gnu, commit 6a10ac8c22beadecabdbb0919c2b50214762f91d, Release)

@@ -1,0 +1,7 @@
+<stdin>:181:8: warning: declaration uses `sorry`
+<stdin>:318:10: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+<stdin>:318:22: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+<stdin>:320:10: warning: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+<stdin>:320:22: warning: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+<stdin>:337:6: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+'Bridge.Skolem.theirs_iff_ours' depends on axioms: [propext, Classical.choice, Quot.sound]

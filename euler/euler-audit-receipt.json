@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-08",
+  "session": "Independent Euler 3D Audit",
+  "target": "EulerBlowupPublic commit 36d3961161f8e7bba9cc8f671e5d0c4a27281239",
+  "predicate": "3/3",
+  "environment": {
+    "where": "WSL Linux environment (not the Docker container)",
+    "lean": "4.34.0-rc2 (6a10ac8c22beadecabdbb0919c2b50214762f91d)",
+    "mathlib": "85e3a25e006c35636f0e53b0e9296caca2685bc0 (equals Euler manifest, built from source, no cache)",
+    "batteries": "d54dddc581e08be364c278052863524bff7a99a9 (equals Euler manifest)",
+    "network_isolation": "none at OS level (no root); dead proxy 127.0.0.1:9, GIT_ALLOW_PROTOCOL=none, packages pre-placed at pinned revs; no traffic capture",
+    "cores": "6 (taskset -c 0-5)",
+    "ram_peak_gb": 5.4
+  },
+  "docker_blocker": {
+    "status": "blocked_out_of_scope",
+    "log_line": "Wsl/Service/CreateInstance/MountDisk/HCS/E_ACCESSDENIED: failed to attach Docker Desktop WSL virtual disk",
+    "log_file": "<local-docker-backend-log>",
+    "timestamps_utc": [
+      "2026-12-08T09:06:32Z",
+      "2026-12-08T09:11:07Z"
+    ],
+    "ruled_out": [
+      "file lock",
+      "read-only attribute",
+      "Defender controlled folder access",
+      "stale WSL state (wsl --shutdown + restart)",
+      "recent Windows update"
+    ]
+  },
+  "build": {
+    "status": "ok",
+    "jobs": 4203,
+    "lake_exit": 0,
+    "errors": 0,
+    "warnings": 0,
+    "sorry_declarations": 0,
+    "start": "2026-12-08T10:20:29+01:00",
+    "end": "2026-12-08T11:19:59+01:00"
+  },
+  "axioms": {
+    "status": "ok",
+    "theorem": "TorusEuler.theorem11",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "exit": 0
+  },
+  "leanchecker": {
+    "status": "ok",
+    "command": "leanchecker --fresh TorusEuler.Theorem11",
+    "exit": 0,
+    "output": "empty (silent success)",
+    "negative_test": false
+  },
+  "static_audit": {
+    "file": "TorusEuler/Statement.lean",
+    "lines": 124,
+    "imports": "Mathlib only",
+    "src_equals_proj": true,
+    "verdict": "no infidelity found",
+    "definitions_checked": [
+      "Vec3",
+      "Velocity",
+      "Pressure",
+      "divergence",
+      "curl",
+      "IsEulerSolution",
+      "IsMaximalEulerSolution",
+      "HasOffOriginLimits",
+      "EulerSingularityWitness",
+      "Theorem11"
+    ],
+    "LaterPrimaryCosts": "proof-internal structure (InductiveUniformStageEstimates.lean:22), not part of the statement; covered by kernel checks",
+    "open_points": [
+      "C^inf = smooth not rechecked against pinned Mathlib (now possible in the pinned WSL Lean environment)",
+      "manuscript cc.pdf not compared to the Lean statement"
+    ]
+  },
+  "sha256": {
+    "Statement.lean": "fff72620940fd1d4b7924d808954fe55fe3ca4d9c97c4970c40e26858e77c34a",
+    "Theorem11.lean": "57b312f7c4c911c5255664ea8dd195036c3673a88db7aaac99612d7a9945d484",
+    "lakefile.toml": "3ec8e3cd65783529893c1ce67028facaca214f39b926664d04ec5dd59bce0ada",
+    "lake-manifest.json": "43b11f03c3196ad835f79c71af55ff043482b53573eb4cfa15dc4fffd5756576",
+    "lean-toolchain": "8190e75a201741065fe508b28955dd64dd72d090babe5f70ce6848879d68ae88",
+    "euler.zip": "c9e531f32be16471a181969ec00cea2a33eabdf371c5ae79f72b08054dff5103",
+    "logs-pinned WSL environment/build.log": "20fbe76fde47121b518cb639c09e8516c41276f604ce8d9fccd42d302757fa0c",
+    "logs-pinned WSL environment/axioms.log": "4d5d1f5b6b17214b05b0b998b42231a196fcb68bc9f9a8c898043d44e8b2915b",
+    "logs-pinned WSL environment/leanchecker.log": "6fbe069ea966987603dfa832180d225074fbd1684af97122379910128c5ea9a6",
+    "logs-pinned WSL environment/prep.log": "397846397a25e1b51d65a64f29d491c014da9afdd34398988fcd4652c4f76e79",
+    "run-lab.sh": "ee2b5d3bc031393c9b65ef587ac5daa75e10a62b6802b5161398f67b9fddda36"
+  }
+}

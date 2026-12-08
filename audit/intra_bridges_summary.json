@@ -1,0 +1,447 @@
+{
+  "mission": "Intra-corpus Lean 4 implication bridges, mutants, and height normalization check",
+  "date": "2026-12-08",
+  "toolchain": "Lean v4.34.0-rc2 (commit 6a10ac8c22be), Mathlib bbcd1968ee6950abe88b85dba6995da346c4b2a8, lean --stdin",
+  "memory_note": "cap 2 GiB enforced on RssAnon (kill above); VmRSS ~6.8 GB is mostly shared mmapped .olean page cache",
+  "height_verdict": {
+    "Height.logHeight1": "RELATIVE (sum over infinite places weighted by v.mult, no division by [K:Q])",
+    "kernel_proof": "IntraBridges.HeightNormalization.logHeight₁_natCast_eq_finrank_mul : logHeight₁ (n:K) = finrank ℚ K * log n (n ≥ 1); logHeight₁_not_absolute on Q(i) = CyclotomicField 4 Q",
+    "absolute_variant_in_mathlib": "NumberField.absMulHeight₁ (power (finrank ℚ ℚ⟮x⟯)⁻¹)",
+    "alpoge_absoluteLogHeight": "logHeight₁ x / finrank ℚ F : correct absolute normalisation (proved on all n:ℕ ≥ 1 by divided_height_natCast; general field-independence = standard fact, NOT proved here)"
+  },
+  "counts": {
+    "files": 6,
+    "files_ok": 6,
+    "theorems_axiom_checked": 30,
+    "bridges_ok": 4,
+    "mutants_ok": 2
+  },
+  "all_ok": true,
+  "items": [
+    {
+      "name": "HeightNormalization",
+      "kind": "height-check",
+      "description": "Height.logHeight₁ normalisation (relative vs absolute)",
+      "lean_file": "lean/HeightNormalization.lean",
+      "lean_sha256": "71697b7e9c1d41cc0bb78a165e3f0c50afc20b1ed4d62752401ca92d216700bd",
+      "log_file": "logs/HeightNormalization.log",
+      "corpus_sources": [],
+      "exit": 0,
+      "killed_over_2GiB": 0,
+      "peak_RssAnon_kB": 465796,
+      "peak_VmRSS_kB": 6798120,
+      "wall_s": 11.061938582,
+      "errors_in_log": 0,
+      "warnings_in_log": 0,
+      "theorems": [
+        {
+          "name": "IntraBridges.HeightNormalization.logHeight₁_natCast_eq_finrank_mul",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sorryAx": false
+        },
+        {
+          "name": "IntraBridges.HeightNormalization.logHeight_pair_eq_finrank_mul",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sorryAx": false
+        },
+        {
+          "name": "IntraBridges.HeightNormalization.finrank_quadField",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sorryAx": false
+        },
+        {
+          "name": "IntraBridges.HeightNormalization.logHeight₁_not_absolute",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sorryAx": false
+        },
+        {
+          "name": "IntraBridges.HeightNormalization.divided_height_agrees",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sorryAx": false
+        },
+        {
+          "name": "IntraBridges.HeightNormalization.divided_height_natCast",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sorryAx": false
+        }
+      ],
+      "zero_sorry_ok": true
+    },
+    {
+      "name": "Mutant_FueterPolya",
+      "kind": "mutants",
+      "description": "FueterPolyaExplicit mutants (a) drop Odd, (b) drop tower bound",
+      "lean_file": "lean/Mutant_FueterPolya.lean",
+      "lean_sha256": "171fddfdcc34042e025f847fccaa3add0c05d157d24b4273bdbcf2a9b19aa90d",
+      "log_file": "logs/Mutant_FueterPolya.log",
+      "corpus_sources": [
+        {
+          "file": "FueterPolyaExplicit.lean",
+          "sha256": "86a32ddbafe5c734f6c135d3c512ee8f8b90f5101b6bbc52ee867118e7df6849",
+          "note": "block copied verbatim (diff checked), sorry theorem removed"
+        }
+      ],
+      "exit": 0,
+      "killed_over_2GiB": 0,
+      "peak_RssAnon_kB": 440820,
+      "peak_VmRSS_kB": 6765468,
+      "wall_s": 4.142688988,
+      "errors_in_log": 0,
+      "warnings_in_log": 0,
+      "theorems": [
+        {
+          "name": "IntraBridges.MutantFueterPolya.mutant_a_false",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sorryAx": false
+        },
+        {
+          "name": "IntraBridges.MutantFueterPolya.mutant_a_false_at_421",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sorryAx": false
+        },
+        {
+          "name": "IntraBridges.MutantFueterPolya.collision_n3",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sorryAx": false
+        },
+        {
+          "name": "IntraBridges.MutantFueterPolya.mutant_b_false",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sorryAx": false
+        },
+        {
+          "name": "IntraBridges.MutantFueterPolya.three_lt_threshold",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sorryAx": false
+        },
+        {
+          "name": "IntraBridges.MutantFueterPolya.statement_restricts_mutant_b",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sorryAx": false
+        }
+      ],
+      "zero_sorry_ok": true
+    },
+    {
+      "name": "Bridge_I1_UniformMordellCountSharp_UniformMordellCount",
+      "kind": "bridge",
+      "description": "I1 UniformMordellCountSharp -> UniformMordellCount",
+      "lean_file": "lean/Bridge_I1_UniformMordellCountSharp_UniformMordellCount.lean",
+      "lean_sha256": "c04105a948b23e35818cdf1f159c63f2671e68f64cafb88e3afbdf1f9f72834a",
+      "log_file": "logs/Bridge_I1_UniformMordellCountSharp_UniformMordellCount.log",
+      "corpus_sources": [
+        {
+          "file": "UniformMordellCount.lean",
+          "sha256": "9bc7b753e1190f9dcc3cfccf39de4b6b8d20393c76bd3db34edeb5b2646d1166"
+        },
+        {
+          "file": "UniformMordellCountSharp.lean",
+          "sha256": "1db181196e4639ca695b149fec110603ae04a3df9f9116caba7b37e355166a19"
+        }
+      ],
+      "exit": 0,
+      "killed_over_2GiB": 0,
+      "peak_RssAnon_kB": 469032,
+      "peak_VmRSS_kB": 6797880,
+      "wall_s": 8.132916691,
+      "errors_in_log": 0,
+      "warnings_in_log": 0,
+      "theorems": [
+        {
+          "name": "IntraBridges.I1.ack11_le_degreeBound",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sorryAx": false
+        },
+        {
+          "name": "IntraBridges.I1.genus_toSharp",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sorryAx": false
+        },
+        {
+          "name": "IntraBridges.I1.count_to_uniformMordellCount",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sorryAx": false
+        },
+        {
+          "name": "IntraBridges.I1.sharp_to_uniformMordellCount",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sorryAx": false
+        }
+      ],
+      "zero_sorry_ok": true
+    },
+    {
+      "name": "Bridge_I2_EffectiveMordell_MordellPlaneCurves",
+      "kind": "bridge",
+      "description": "I2 EffectiveMordell <-> MordellPlaneCurves (Plane iff Statement)",
+      "lean_file": "lean/Bridge_I2_EffectiveMordell_MordellPlaneCurves.lean",
+      "lean_sha256": "3518ac0e3e5275d6a1c03e40eee48fb5a13659b7248d110baba7b6846110ccec",
+      "log_file": "logs/Bridge_I2_EffectiveMordell_MordellPlaneCurves.log",
+      "corpus_sources": [
+        {
+          "file": "EffectiveMordell.lean",
+          "sha256": "ce2d991133cb7bb241af7d03752acc94153e3a9bbf44dcb7d242ba00b6bf226a"
+        },
+        {
+          "file": "MordellPlaneCurves.lean",
+          "sha256": "c13055d5ae5ec9e3734edc6b80d12c4aab876976b381642a136bb65ffc3b9b47"
+        }
+      ],
+      "exit": 0,
+      "killed_over_2GiB": 0,
+      "peak_RssAnon_kB": 470724,
+      "peak_VmRSS_kB": 6799048,
+      "wall_s": 4.962933976,
+      "errors_in_log": 0,
+      "warnings_in_log": 0,
+      "theorems": [
+        {
+          "name": "IntraBridges.I2.plane_to_mordellPlaneCurves",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sorryAx": false
+        },
+        {
+          "name": "IntraBridges.I2.mordellPlaneCurves_to_plane",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sorryAx": false
+        },
+        {
+          "name": "IntraBridges.I2.plane_iff_mordellPlaneCurves",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sorryAx": false
+        },
+        {
+          "name": "IntraBridges.I2.effectiveMordell_to_mordellPlaneCurves",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sorryAx": false
+        }
+      ],
+      "zero_sorry_ok": true
+    },
+    {
+      "name": "Bridge_I3_EffectiveFaltingsCosets_EffectiveFaltings",
+      "kind": "bridge",
+      "description": "I3 EffectiveFaltingsCosets -> AckermannBounds.1 and -> EffectiveFaltings.Statement",
+      "lean_file": "lean/Bridge_I3_EffectiveFaltingsCosets_EffectiveFaltings.lean",
+      "lean_sha256": "77d828192b05b3cffd2f6d5e4f9e22fcfc7b34102faebb49a82c6a633383243d",
+      "log_file": "logs/Bridge_I3_EffectiveFaltingsCosets_EffectiveFaltings.log",
+      "corpus_sources": [
+        {
+          "file": "EffectiveFaltings.lean",
+          "sha256": "ae802dc4960fcbc48abc505a0fdb9defbc25b37186034dfa04fb6fdc0ddf3d5e"
+        },
+        {
+          "file": "EffectiveFaltingsCosets.lean",
+          "sha256": "51fd4eed0ad55569f90d76bbef394f6541ec0a6194cb39dc4c743f999685a3cb"
+        }
+      ],
+      "exit": 0,
+      "killed_over_2GiB": 0,
+      "peak_RssAnon_kB": 523832,
+      "peak_VmRSS_kB": 6853244,
+      "wall_s": 10.374386393,
+      "errors_in_log": 0,
+      "warnings_in_log": 0,
+      "theorems": [
+        {
+          "name": "IntraBridges.I3.cutOut_to_offCosets",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sorryAx": false
+        },
+        {
+          "name": "IntraBridges.I3.cutOut_and_list_to_ackermannBounds",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sorryAx": false
+        },
+        {
+          "name": "IntraBridges.I3.offCosets_transport",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sorryAx": false
+        },
+        {
+          "name": "IntraBridges.I3.additionLaws_transport",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sorryAx": false
+        },
+        {
+          "name": "IntraBridges.I3.cosets_to_faltings",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sorryAx": false
+        }
+      ],
+      "zero_sorry_ok": true
+    },
+    {
+      "name": "Bridge_I4_SzpiroSharp_Szpiro",
+      "kind": "bridge",
+      "description": "I4 SzpiroConjectureSharp.OverRationals -> SzpiroConjecture.OverRationals",
+      "lean_file": "lean/Bridge_I4_SzpiroSharp_Szpiro.lean",
+      "lean_sha256": "5319ffe6ee91be49fb7a15520eb7ae74a66cc03fa2fe526ba0afaa8f83456628",
+      "log_file": "logs/Bridge_I4_SzpiroSharp_Szpiro.log",
+      "corpus_sources": [
+        {
+          "file": "SzpiroConjecture.lean",
+          "sha256": "5b263260bd27c4c5df723b5ad31f7bdfaf741e150e8454b59d168a8b76e0c77d"
+        },
+        {
+          "file": "SzpiroConjectureSharp.lean",
+          "sha256": "b70a5b2689a0cc40611d3385f46158032b4e5c8c126905b7c6dcf4f3c2863bd9"
+        }
+      ],
+      "exit": 0,
+      "killed_over_2GiB": 0,
+      "peak_RssAnon_kB": 468092,
+      "peak_VmRSS_kB": 6794316,
+      "wall_s": 9.80093726,
+      "errors_in_log": 0,
+      "warnings_in_log": 0,
+      "theorems": [
+        {
+          "name": "IntraBridges.I4.isTateForm_kmap",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sorryAx": false
+        },
+        {
+          "name": "IntraBridges.I4.oggValues_eq",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sorryAx": false
+        },
+        {
+          "name": "IntraBridges.I4.conductor_eq",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sorryAx": false
+        },
+        {
+          "name": "IntraBridges.I4.sharp_to_overRationals",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sorryAx": false
+        },
+        {
+          "name": "IntraBridges.I4.sharpStatement_to_overRationals",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sorryAx": false
+        }
+      ],
+      "zero_sorry_ok": true
+    }
+  ]
+}

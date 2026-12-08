@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-08",
+  "toolchain": {
+    "lean": "v4.34.0-rc2",
+    "mathlib": "bbcd1968",
+    "runner": "lean --stdin against pinned Lean v4.34.0-rc2 / Mathlib bbcd1968"
+  },
+  "method": "Each Verify_*.lean = statements_only source verbatim minus the line `theorem statement : Statement := sorry`, plus proofs; prefix checked byte-identical with cmp.",
+  "points": [
+    {
+      "id": 1,
+      "source": "EffectiveFaltingsCosets.lean:414",
+      "claim": "forall j b, jump^[j] vojtaConst b <= ack (12 + j) (b + 5)",
+      "verdict": "TRUE_PROVED",
+      "lean_theorem": "VerifyL414.line414",
+      "file": "Verify_EffectiveFaltingsCosets_l414.lean",
+      "compile": {
+        "rc": 0,
+        "errors": 0,
+        "sorry_warn": 0,
+        "secs": 36
+      },
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "notes": [
+        "The audit sketch 'G <= ack m (.+3) implies jump G <= ack (m+1) (.+3)' is false: jump (ack m) grows like ack(m+1) o ack(m+1).",
+        "Correct invariant: Q m G := forall b, G b <= (ack m)^[3] b; jump maps Q m to Q (m+1) for m >= 4 (lemma jump_step).",
+        "Base: baseBound constantZero blockSize satisfies Q 4 via tower bounds T 3020 (b+100000) <= ack 4 (b+103020) <= (ack 4)^[3] b.",
+        "vojtaConst = jump^[7] baseBound, so jump^[j] vojtaConst satisfies Q (11+j), hence <= ack (12+j) (b+3) <= ack (12+j) (b+5).",
+        "Only this conjunct of ExplicitWith is checked; computability and the other conjuncts are not."
+      ]
+    },
+    {
+      "id": 2,
+      "source": "SharpMordellConjecture.lean:653",
+      "claim": "DiscMordell lacks the hypothesis 2 < 2g + deg",
+      "verdict": "NOT_A_BUG_ON_CHECKED_CASE",
+      "lean_theorems": [
+        "SharpMordellConjecture.VerifyDisc.diffHeight_eq_zero",
+        "SharpMordellConjecture.VerifyDisc.conductor_nonneg",
+        "SharpMordellConjecture.VerifyDisc.discLe_genus_zero",
+        "SharpMordellConjecture.VerifyDisc.discMordell_genus_zero"
+      ],
+      "file": "Verify_SharpMordell_DiscMordell_LowDeg.lean",
+      "compile": {
+        "rc": 0,
+        "errors": 0,
+        "sorry_warn": 0,
+        "secs": 8
+      },
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "notes": [
+        "diffHeight of at most 2 points is 0; conductor >= 0; so DiscLe h holds for every h >= 0 when genus = 0 and all polynomials f with IsPolynomial have degree <= 2.",
+        "Hence the DiscMordell bound (1 + 1/(s+1)) * conductor + G s holds on these degenerate pairs for any G.",
+        "Limits: the geometric link deg f = P.degree is an explicit hypothesis (hdeg), not proved in Lean; the degenerate case genus 1, degree 0 (second conjunct DivisorHeightLe) is not covered."
+      ]
+    },
+    {
+      "id": 3,
+      "source": "DedekindConjecture.lean:15",
+      "claim": "Compositum: zeta_{K sup M} zeta_{K inf M} / (zeta_K zeta_M) entire",
+      "verdict": "GENUINE_CONJECTURE_CONDITIONAL_ON_ARTIN",
+      "lean_theorems": [
+        "DedekindConjecture.VerifyCompositum.fixedSub_sup",
+        "DedekindConjecture.VerifyCompositum.compositum_multiplicity_nonneg"
+      ],
+      "file": "Verify_Dedekind_Compositum_CharPos.lean",
+      "compile": {
+        "rc": 0,
+        "errors": 0,
+        "sorry_warn": 0,
+        "secs": 3
+      },
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "notes": [
+        "Proved: for any finite-dimensional representation, dim V^H1 + dim V^H2 <= dim V^(H1 inf H2) + dim V^(H1 sup H2).",
+        "By Frobenius reciprocity (not formalized) this is the multiplicity of each irreducible in Ind_{H1 inf H2} 1 + Ind_{H1 sup H2} 1 - Ind_{H1} 1 - Ind_{H2} 1, so the character is effective with no trivial part.",
+        "Therefore Compositum follows from Artin's holomorphy conjecture; it is open, not false. Galois/L-function dictionary not formalized."
+      ]
+    }
+  ],
+  "files_sha256": {
+    "Verify_EffectiveFaltingsCosets_l414.lean": "f367a8da4fe7e83604e2d3353f6ea1cfd024ebe642a6698c61851054912f4c92",
+    "Verify_SharpMordell_DiscMordell_LowDeg.lean": "d470810b0b386e25b7a7c404a53ff53f4734e548343c4145dce94da87ee19de9",
+    "Verify_Dedekind_Compositum_CharPos.lean": "5593dd069e8336bcda63a446620c98523ffbf6c29cbab70036e0973667b5b674"
+  }
+}

@@ -1,0 +1,5 @@
+'IntraBridges.I5.relFixed_to_sharpFixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntraBridges.I5.sharpFixed_to_sharpAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntraBridges.I5.slopeOne_to_ineq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntraBridges.I5.relative_to_fields' depends on axioms: [propext, Classical.choice, Quot.sound]
+== runner: exit=0 killed_over_2GiB=0 peak_RssAnon_kB=481900 peak_VmRSS_kB=6823692 wall_s=3.699918768 lean=Lean (version 4.34.0-rc2, x86_64-unknown-linux-gnu, commit 6a10ac8c22beadecabdbb0919c2b50214762f91d, Release)

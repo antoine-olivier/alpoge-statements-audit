@@ -1,0 +1,574 @@
+{
+ "mission": "standalone-check banc certifie Skolem p-adique, Independent Audit Pass",
+ "suites_traitees": 11001,
+ "certifiees": 11001,
+ "non_certifiees": 0,
+ "taux_certification_pct": 100.0,
+ "par_ordre": {
+  "3": {
+   "suites": 4001,
+   "certifiees": 4001,
+   "non_certifiees": 0,
+   "taux_certification_pct": 100.0,
+   "certifiees_sans_zero_entier": 3391,
+   "certifiees_avec_zeros_entiers": 610,
+   "p_min": 2,
+   "p_median": 13,
+   "p_max": 6361,
+   "p_inferieur_100": 3509,
+   "p_inferieur_1000": 3985,
+   "p_au_moins_1000": 16,
+   "L_median": 16,
+   "L_max": 498,
+   "feuilles_max": 21
+  },
+  "4": {
+   "suites": 3500,
+   "certifiees": 3500,
+   "non_certifiees": 0,
+   "taux_certification_pct": 100.0,
+   "certifiees_sans_zero_entier": 2841,
+   "certifiees_avec_zeros_entiers": 659,
+   "p_min": 2,
+   "p_median": 109,
+   "p_max": 13001,
+   "p_inferieur_100": 1664,
+   "p_inferieur_1000": 3251,
+   "p_au_moins_1000": 249,
+   "L_median": 106,
+   "L_max": 3136,
+   "feuilles_max": 24
+  },
+  "5": {
+   "suites": 3500,
+   "certifiees": 3500,
+   "non_certifiees": 0,
+   "taux_certification_pct": 100.0,
+   "certifiees_sans_zero_entier": 2067,
+   "certifiees_avec_zeros_entiers": 1433,
+   "p_min": 2,
+   "p_median": 1223,
+   "p_max": 29297,
+   "p_inferieur_100": 559,
+   "p_inferieur_1000": 1584,
+   "p_au_moins_1000": 1916,
+   "L_median": 1125,
+   "L_max": 25588,
+   "feuilles_max": 53
+  }
+ },
+ "distribution_zeros": {
+  "3": {
+   "zeros_naturels": {
+    "0": 3428,
+    "1": 535,
+    "2": 35,
+    "3": 2,
+    "6": 1
+   },
+   "zeros_entiers_total": {
+    "0": 3391,
+    "1": 557,
+    "2": 49,
+    "3": 3,
+    "6": 1
+   },
+   "max_zeros_naturels": 6,
+   "max_zeros_entiers": 6
+  },
+  "4": {
+   "zeros_naturels": {
+    "0": 2870,
+    "1": 576,
+    "2": 50,
+    "3": 4
+   },
+   "zeros_entiers_total": {
+    "0": 2841,
+    "1": 597,
+    "2": 58,
+    "3": 4
+   },
+   "max_zeros_naturels": 3,
+   "max_zeros_entiers": 3
+  },
+  "5": {
+   "zeros_naturels": {
+    "0": 2121,
+    "1": 1131,
+    "2": 228,
+    "3": 19,
+    "4": 1
+   },
+   "zeros_entiers_total": {
+    "0": 2067,
+    "1": 1133,
+    "2": 270,
+    "3": 26,
+    "4": 2,
+    "6": 1,
+    "7": 1
+   },
+   "max_zeros_naturels": 4,
+   "max_zeros_entiers": 7
+  }
+ },
+ "verification_independante": {
+  "verificateur": "verify_certificates.py (Python stdlib pure)",
+  "enregistrements_verifies": 11001,
+  "acceptes": 11001,
+  "faux_certificats": 0,
+  "taux_acceptation_pct": 100.0,
+  "plage_crible_zeros": 50000,
+  "temps_mur_s": 305.2,
+  "temps_cpu_cumule_s": 3649.8,
+  "workers": 12,
+  "autotests_mutations": {
+   "reussis": 37,
+   "total": 37
+  }
+ },
+ "generateur": {
+  "temps_mur_s": 267.5,
+  "temps_cpu_cumule_s": 3199.2,
+  "temps_corpus_s": 3.5,
+  "parametres": {
+   "N_SEARCH": 2000,
+   "NEG_SEARCH": 2000,
+   "LCAP": 4096,
+   "TMAX": 8,
+   "KLIST": [
+    40,
+    100
+   ],
+   "DISC_BUDGET": 400,
+   "PRIMES_max": 29989,
+   "n_primes": 3245,
+   "counts": [
+    4000,
+    3500,
+    3500
+   ]
+  }
+ },
+ "berstel": {
+  "id": "berstel",
+  "zeros_entiers": [
+   0,
+   1,
+   4,
+   6,
+   13,
+   52
+  ],
+  "zeros_naturels": [
+   0,
+   1,
+   4,
+   6,
+   13,
+   52
+  ],
+  "premier": 3,
+  "L": 13,
+  "feuilles": [
+   [
+    0,
+    13,
+    3,
+    40
+   ],
+   [
+    1,
+    13,
+    1,
+    40
+   ],
+   [
+    4,
+    13,
+    1,
+    40
+   ],
+   [
+    6,
+    13,
+    1,
+    40
+   ]
+  ]
+ },
+ "sha256": {
+  "corpus.jsonl": "9686d38f145a647ead7070b7c839c9aac13b768a73c0a5f1f72892af8a9e3548",
+  "skolem_bench.jsonl": "fb08addf98fd214068209d081d72630383fcd131778479e15b71bc2ff9552c09"
+ },
+ "cas_durs_ordre5_plus_grands_premiers": [
+  {
+   "id": "k5-01930",
+   "a": [
+    -4,
+    -5,
+    4,
+    0,
+    2
+   ],
+   "init": [
+    -1,
+    1,
+    0,
+    -5,
+    -1
+   ],
+   "p": 29297,
+   "L": 14648,
+   "zeros": [
+    2
+   ],
+   "neg_zeros": []
+  },
+  {
+   "id": "k5-02755",
+   "a": [
+    0,
+    -2,
+    2,
+    3,
+    4
+   ],
+   "init": [
+    4,
+    1,
+    5,
+    1,
+    1
+   ],
+   "p": 29207,
+   "L": 14603,
+   "zeros": [],
+   "neg_zeros": []
+  },
+  {
+   "id": "k5-00699",
+   "a": [
+    3,
+    -4,
+    -5,
+    1,
+    3
+   ],
+   "init": [
+    4,
+    -2,
+    -1,
+    -5,
+    1
+   ],
+   "p": 28909,
+   "L": 14454,
+   "zeros": [],
+   "neg_zeros": []
+  },
+  {
+   "id": "k5-02235",
+   "a": [
+    3,
+    5,
+    0,
+    -4,
+    4
+   ],
+   "init": [
+    3,
+    -2,
+    -4,
+    3,
+    5
+   ],
+   "p": 26893,
+   "L": 13446,
+   "zeros": [],
+   "neg_zeros": []
+  },
+  {
+   "id": "k5-00639",
+   "a": [
+    -3,
+    -1,
+    -1,
+    5,
+    -1
+   ],
+   "init": [
+    4,
+    3,
+    -3,
+    -3,
+    -3
+   ],
+   "p": 26821,
+   "L": 1788,
+   "zeros": [],
+   "neg_zeros": []
+  },
+  {
+   "id": "k5-00370",
+   "a": [
+    -3,
+    -1,
+    3,
+    2,
+    -4
+   ],
+   "init": [
+    -2,
+    2,
+    2,
+    -1,
+    -3
+   ],
+   "p": 25741,
+   "L": 4290,
+   "zeros": [],
+   "neg_zeros": []
+  },
+  {
+   "id": "k5-02626",
+   "a": [
+    4,
+    0,
+    -1,
+    0,
+    -3
+   ],
+   "init": [
+    4,
+    -4,
+    -1,
+    1,
+    5
+   ],
+   "p": 25589,
+   "L": 25588,
+   "zeros": [],
+   "neg_zeros": []
+  },
+  {
+   "id": "k5-01238",
+   "a": [
+    -1,
+    -3,
+    4,
+    -2,
+    -2
+   ],
+   "init": [
+    -2,
+    1,
+    -4,
+    0,
+    3
+   ],
+   "p": 25339,
+   "L": 8446,
+   "zeros": [
+    3
+   ],
+   "neg_zeros": []
+  },
+  {
+   "id": "k5-00313",
+   "a": [
+    -4,
+    5,
+    -5,
+    4,
+    5
+   ],
+   "init": [
+    -3,
+    -5,
+    -5,
+    -1,
+    -4
+   ],
+   "p": 22159,
+   "L": 11079,
+   "zeros": [],
+   "neg_zeros": []
+  },
+  {
+   "id": "k5-02420",
+   "a": [
+    1,
+    -3,
+    -1,
+    -2,
+    1
+   ],
+   "init": [
+    5,
+    2,
+    3,
+    -1,
+    1
+   ],
+   "p": 22159,
+   "L": 11079,
+   "zeros": [],
+   "neg_zeros": []
+  },
+  {
+   "id": "k5-02394",
+   "a": [
+    0,
+    -5,
+    3,
+    3,
+    2
+   ],
+   "init": [
+    -2,
+    -4,
+    -4,
+    -5,
+    -1
+   ],
+   "p": 21391,
+   "L": 10695,
+   "zeros": [],
+   "neg_zeros": []
+  },
+  {
+   "id": "k5-02225",
+   "a": [
+    5,
+    -5,
+    -5,
+    -3,
+    3
+   ],
+   "init": [
+    -4,
+    0,
+    2,
+    1,
+    -5
+   ],
+   "p": 21101,
+   "L": 21100,
+   "zeros": [
+    1
+   ],
+   "neg_zeros": []
+  },
+  {
+   "id": "k5-03113",
+   "a": [
+    -1,
+    3,
+    1,
+    2,
+    3
+   ],
+   "init": [
+    -4,
+    -1,
+    -3,
+    2,
+    -1
+   ],
+   "p": 20627,
+   "L": 10313,
+   "zeros": [
+    6
+   ],
+   "neg_zeros": []
+  },
+  {
+   "id": "k5-00910",
+   "a": [
+    0,
+    3,
+    -5,
+    -1,
+    -3
+   ],
+   "init": [
+    2,
+    4,
+    2,
+    -2,
+    -3
+   ],
+   "p": 20089,
+   "L": 10044,
+   "zeros": [],
+   "neg_zeros": []
+  },
+  {
+   "id": "k5-02477",
+   "a": [
+    -2,
+    0,
+    -1,
+    3,
+    3
+   ],
+   "init": [
+    0,
+    3,
+    -4,
+    -4,
+    5
+   ],
+   "p": 19609,
+   "L": 9804,
+   "zeros": [
+    0
+   ],
+   "neg_zeros": [
+    -1
+   ]
+  }
+ ],
+ "premiers_par_tranche_de_100_(ordre)": {
+  "3": {
+   "0": 3509,
+   "100": 323,
+   "300": 38,
+   "400": 16,
+   "200": 79,
+   "1000": 16,
+   "800": 4,
+   "500": 4,
+   "900": 4,
+   "600": 8
+  },
+  "4": {
+   "100": 501,
+   "900": 43,
+   "0": 1664,
+   "300": 199,
+   "400": 184,
+   "200": 272,
+   "1000": 249,
+   "700": 72,
+   "600": 117,
+   "800": 76,
+   "500": 123
+  },
+  "5": {
+   "300": 120,
+   "1000": 1916,
+   "0": 559,
+   "200": 135,
+   "600": 99,
+   "700": 87,
+   "100": 176,
+   "800": 116,
+   "400": 138,
+   "500": 83,
+   "900": 71
+  }
+ }
+}

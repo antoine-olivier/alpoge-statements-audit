@@ -1,0 +1,5 @@
+'IntraBridges.I2.plane_to_mordellPlaneCurves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntraBridges.I2.mordellPlaneCurves_to_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntraBridges.I2.plane_iff_mordellPlaneCurves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntraBridges.I2.effectiveMordell_to_mordellPlaneCurves' depends on axioms: [propext, Classical.choice, Quot.sound]
+== runner: exit=0 killed_over_2GiB=0 peak_RssAnon_kB=470724 peak_VmRSS_kB=6799048 wall_s=4.962933976 lean=Lean (version 4.34.0-rc2, x86_64-unknown-linux-gnu, commit 6a10ac8c22beadecabdbb0919c2b50214762f91d, Release)

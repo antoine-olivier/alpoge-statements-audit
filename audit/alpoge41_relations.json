@@ -1,0 +1,1380 @@
+{
+  "file_count": 41,
+  "shared_def_name_count": 186,
+  "exact_clone_cluster_count": 162,
+  "implication_pair_candidate_count": 62,
+  "growth_markers_by_file": {
+    "AbcInequalityFields.lean": {
+      "tower": 3
+    },
+    "AbcInequalityRationals.lean": {
+      "tower": 3
+    },
+    "BogomolovMiyaokaYau.lean": {
+      "Computable": 1
+    },
+    "BombieriLangConjecture.lean": {
+      "ack": 1
+    },
+    "BombieriLangHeights.lean": {
+      "ack": 8
+    },
+    "BombieriLangHypersurface.lean": {
+      "ack": 3
+    },
+    "ClassGroupsAndFields.lean": {
+      "tower": 4
+    },
+    "EffectiveFaltings.lean": {
+      "Computable": 1,
+      "ack": 1
+    },
+    "EffectiveFaltingsCosets.lean": {
+      "jump": 10,
+      "Computable": 1,
+      "ack": 7
+    },
+    "EffectiveShafarevich.lean": {
+      "ack": 1
+    },
+    "ErdosSzemeredi.lean": {
+      "tower": 4
+    },
+    "FourTermEquation.lean": {
+      "ack": 2
+    },
+    "HeightConjecture.lean": {
+      "ack": 2
+    },
+    "LangSilvermanConjecture.lean": {
+      "ack": 1
+    },
+    "ShafarevichVarieties.lean": {
+      "Computable": 3
+    },
+    "SharpMordellConjecture.lean": {
+      "jump": 2,
+      "ack": 13,
+      "Computable": 2
+    },
+    "SkolemPositivity.lean": {
+      "Computable₂": 3,
+      "Computable": 6
+    },
+    "SkolemProblem.lean": {
+      "tower": 4,
+      "ComputablePred": 1,
+      "Computable": 2,
+      "Computable₂": 1
+    },
+    "SzpiroConjecture.lean": {
+      "tower": 4,
+      "Computable₂": 1
+    },
+    "SzpiroConjectureSharp.lean": {
+      "tower": 3
+    },
+    "TorsionConjecture.lean": {
+      "ack": 2
+    },
+    "UniformBombieriLang.lean": {
+      "ack": 1
+    },
+    "UniformMordellCount.lean": {
+      "jump": 2,
+      "ack": 1
+    },
+    "UniformMordellCountSharp.lean": {
+      "ack": 2
+    },
+    "VojtaConjecture.lean": {
+      "tower": 4
+    },
+    "ZilberPinkConjecture.lean": {
+      "ack": 2
+    },
+    "ZilberPinkHeights.lean": {
+      "ack": 2
+    }
+  },
+  "top_shared_defs": {
+    "absoluteLogHeight": [
+      "AbcInequalityFields.lean",
+      "AbcInequalityRelative.lean",
+      "EffectiveMordell.lean",
+      "EffectiveMordellSharp.lean",
+      "EffectiveShafarevich.lean",
+      "MordellPlaneCurves.lean",
+      "SzpiroConjectureSharp.lean",
+      "UniformMordellCountSharp.lean"
+    ],
+    "forms": [
+      "BogomolovMiyaokaYau.lean",
+      "EffectiveMordell.lean",
+      "EffectiveShafarevich.lean",
+      "SharpMordellConjecture.lean",
+      "UniformMordellCount.lean",
+      "UniformMordellCountSharp.lean",
+      "ZilberPinkConjecture.lean",
+      "ZilberPinkHeights.lean"
+    ],
+    "tower": [
+      "AbcInequalityFields.lean",
+      "AbcInequalityRationals.lean",
+      "ClassGroupsAndFields.lean",
+      "ErdosSzemeredi.lean",
+      "SkolemProblem.lean",
+      "SzpiroConjecture.lean",
+      "SzpiroConjectureSharp.lean",
+      "VojtaConjecture.lean"
+    ],
+    "Point": [
+      "EffectiveFaltings.lean",
+      "EffectiveFaltingsCosets.lean",
+      "SharpMordellConjecture.lean",
+      "TorsionConjecture.lean",
+      "UniformMordellCount.lean",
+      "UniformMordellCountSharp.lean",
+      "VojtaConjecture.lean"
+    ],
+    "SmoothCurve": [
+      "BogomolovMiyaokaYau.lean",
+      "EffectiveMordell.lean",
+      "EffectiveShafarevich.lean",
+      "SharpMordellConjecture.lean",
+      "UniformMordellCount.lean",
+      "UniformMordellCountSharp.lean"
+    ],
+    "SmoothCurve.constants": [
+      "BogomolovMiyaokaYau.lean",
+      "EffectiveMordell.lean",
+      "EffectiveShafarevich.lean",
+      "SharpMordellConjecture.lean",
+      "UniformMordellCount.lean",
+      "UniformMordellCountSharp.lean"
+    ],
+    "SmoothCurve.formsOn": [
+      "BogomolovMiyaokaYau.lean",
+      "EffectiveMordell.lean",
+      "EffectiveShafarevich.lean",
+      "SharpMordellConjecture.lean",
+      "UniformMordellCount.lean",
+      "UniformMordellCountSharp.lean"
+    ],
+    "SmoothCurve.localRing": [
+      "BogomolovMiyaokaYau.lean",
+      "EffectiveMordell.lean",
+      "EffectiveShafarevich.lean",
+      "SharpMordellConjecture.lean",
+      "UniformMordellCount.lean",
+      "UniformMordellCountSharp.lean"
+    ],
+    "field": [
+      "BogomolovMiyaokaYau.lean",
+      "EffectiveMordell.lean",
+      "EffectiveShafarevich.lean",
+      "SharpMordellConjecture.lean",
+      "UniformMordellCount.lean",
+      "UniformMordellCountSharp.lean"
+    ],
+    "genus": [
+      "BogomolovMiyaokaYau.lean",
+      "EffectiveMordell.lean",
+      "EffectiveShafarevich.lean",
+      "SharpMordellConjecture.lean",
+      "UniformMordellCount.lean",
+      "UniformMordellCountSharp.lean"
+    ],
+    "AbelianVariety": [
+      "EffectiveFaltings.lean",
+      "EffectiveFaltingsCosets.lean",
+      "HeightConjecture.lean",
+      "LangSilvermanConjecture.lean",
+      "TorsionConjecture.lean"
+    ],
+    "AlgOfSize": [
+      "BombieriLangConjecture.lean",
+      "BombieriLangHeights.lean",
+      "BombieriLangHypersurface.lean",
+      "EffectiveFaltingsCosets.lean",
+      "VojtaConjecture.lean"
+    ],
+    "Bounded": [
+      "BombieriLangConjecture.lean",
+      "BombieriLangHeights.lean",
+      "BombieriLangHypersurface.lean",
+      "EffectiveFaltingsCosets.lean",
+      "VojtaConjecture.lean"
+    ],
+    "Exceptional": [
+      "BombieriLangConjecture.lean",
+      "BombieriLangHeights.lean",
+      "BombieriLangHypersurface.lean",
+      "EffectiveFaltingsCosets.lean",
+      "VojtaConjecture.lean"
+    ],
+    "Closed": [
+      "EffectiveFaltingsCosets.lean",
+      "UniformBombieriLang.lean",
+      "ZilberPinkConjecture.lean",
+      "ZilberPinkHeights.lean"
+    ],
+    "Ground": [
+      "EffectiveFaltings.lean",
+      "EffectiveFaltingsCosets.lean",
+      "LangSilvermanConjecture.lean",
+      "TorsionConjecture.lean"
+    ],
+    "IsFrame": [
+      "BogomolovMiyaokaYau.lean",
+      "SharpMordellConjecture.lean",
+      "ZilberPinkConjecture.lean",
+      "ZilberPinkHeights.lean"
+    ],
+    "Place": [
+      "EffectiveMordell.lean",
+      "EffectiveMordellSharp.lean",
+      "MordellPlaneCurves.lean",
+      "VojtaConjecture.lean"
+    ],
+    "Regular": [
+      "HeightConjecture.lean",
+      "LangSilvermanConjecture.lean",
+      "ShafarevichVarieties.lean",
+      "UniformBombieriLang.lean"
+    ],
+    "Special": [
+      "BombieriLangHeights.lean",
+      "EffectiveMordellSharp.lean",
+      "ZilberPinkConjecture.lean",
+      "ZilberPinkHeights.lean"
+    ],
+    "arithmeticAction": [
+      "SerreUniformityQuestion.lean",
+      "TorsionConjecture.lean",
+      "ZilberPinkConjecture.lean",
+      "ZilberPinkHeights.lean"
+    ],
+    "functionField": [
+      "BombieriLangConjecture.lean",
+      "BombieriLangHypersurface.lean",
+      "HeightConjecture.lean",
+      "LangSilvermanConjecture.lean"
+    ],
+    "Algebraic": [
+      "EffectiveFaltings.lean",
+      "EffectiveFaltingsCosets.lean",
+      "TorsionConjecture.lean"
+    ],
+    "AlgebraicNumbers": [
+      "EffectiveMordell.lean",
+      "EffectiveMordellSharp.lean",
+      "MordellPlaneCurves.lean"
+    ],
+    "Count": [
+      "ShafarevichVarieties.lean",
+      "UniformBombieriLang.lean",
+      "UniformMordellCountSharp.lean"
+    ],
+    "CutOutInWeight": [
+      "EffectiveFaltingsCosets.lean",
+      "UniformBombieriLang.lean",
+      "ZilberPinkConjecture.lean"
+    ],
+    "Genus": [
+      "EffectiveMordell.lean",
+      "EffectiveMordellSharp.lean",
+      "MordellPlaneCurves.lean"
+    ],
+    "HasLargeHeight": [
+      "EffectiveMordell.lean",
+      "EffectiveMordellSharp.lean",
+      "MordellPlaneCurves.lean"
+    ],
+    "HasTrdeg": [
+      "BombieriLangConjecture.lean",
+      "BombieriLangHeights.lean",
+      "BombieriLangHypersurface.lean"
+    ],
+    "IndependentRatios": [
+      "BombieriLangConjecture.lean",
+      "BombieriLangHeights.lean",
+      "BombieriLangHypersurface.lean"
+    ]
+  },
+  "top_implication_candidates": [
+    {
+      "file_a": "ZilberPinkConjecture.lean",
+      "file_b": "ZilberPinkHeights.lean",
+      "shared_count": 34,
+      "jaccard": 0.515,
+      "shared_defs": [
+        "Arithmetic",
+        "Closed",
+        "Comp",
+        "Datum",
+        "FrameMatrix",
+        "HeightAtMost",
+        "Index",
+        "IsAut",
+        "IsForm",
+        "IsFrame",
+        "LieLattice",
+        "Optimal"
+      ]
+    },
+    {
+      "file_a": "SzpiroConjecture.lean",
+      "file_b": "SzpiroConjectureSharp.lean",
+      "shared_count": 26,
+      "jaccard": 0.634,
+      "shared_defs": [
+        "DivAt",
+        "HasCoefficientOrders",
+        "HasCuspAtOrigin",
+        "HasStarOrders",
+        "IntegralAt",
+        "IsGloballyMinimal",
+        "IsModelAt",
+        "IsModelOf",
+        "IsTateForm",
+        "KodairaSymbol",
+        "KodairaSymbol.componentCount",
+        "OverField"
+      ]
+    },
+    {
+      "file_a": "HeightConjecture.lean",
+      "file_b": "LangSilvermanConjecture.lean",
+      "shared_count": 24,
+      "jaccard": 0.364,
+      "shared_defs": [
+        "AbelianVariety",
+        "DegreeBelow",
+        "Eventually",
+        "HasGoodReductionAt",
+        "IsCompositum",
+        "IsInertiaAt",
+        "IsNeron",
+        "IsSmoothPlace",
+        "Regular",
+        "RegularOn",
+        "SmoothModel",
+        "TopFormModel"
+      ]
+    },
+    {
+      "file_a": "BombieriLangConjecture.lean",
+      "file_b": "BombieriLangHypersurface.lean",
+      "shared_count": 18,
+      "jaccard": 0.5,
+      "shared_defs": [
+        "AlgOfSize",
+        "BigDivisorial",
+        "Bounded",
+        "Exceptional",
+        "FracField",
+        "HasTrdeg",
+        "IndependentRatios",
+        "IsDivisorial",
+        "IsGeneralType",
+        "IsPoint",
+        "IsRegularOn",
+        "PluriForm"
+      ]
+    },
+    {
+      "file_a": "BogomolovMiyaokaYau.lean",
+      "file_b": "SharpMordellConjecture.lean",
+      "shared_count": 17,
+      "jaccard": 0.108,
+      "shared_defs": [
+        "HasValue",
+        "IsBaseChange",
+        "IsDualising",
+        "IsFrame",
+        "IsNodal",
+        "SmoothCurve",
+        "SmoothCurve.constants",
+        "SmoothCurve.formsOn",
+        "SmoothCurve.localRing",
+        "field",
+        "forms",
+        "genus"
+      ]
+    },
+    {
+      "file_a": "BombieriLangConjecture.lean",
+      "file_b": "BombieriLangHeights.lean",
+      "shared_count": 14,
+      "jaccard": 0.187,
+      "shared_defs": [
+        "AlgOfSize",
+        "Bounded",
+        "Exceptional",
+        "HasTrdeg",
+        "IndependentRatios",
+        "IsDivisorial",
+        "IsGeneralType",
+        "IsLogGeneralType",
+        "IsLogOn",
+        "IsRegularOn",
+        "OffBoundary",
+        "PluriForm"
+      ]
+    },
+    {
+      "file_a": "EffectiveFaltings.lean",
+      "file_b": "EffectiveFaltingsCosets.lean",
+      "shared_count": 13,
+      "jaccard": 0.217,
+      "shared_defs": [
+        "AbelianVariety",
+        "AbelianVariety.Charts.IsLawOn",
+        "AdditionLawsExist",
+        "Algebraic",
+        "Charts",
+        "Charts.Coordinates",
+        "Ground",
+        "Homogeneous",
+        "OffCosetsWith",
+        "Point",
+        "coeffHeight",
+        "specMap"
+      ]
+    },
+    {
+      "file_a": "BombieriLangHeights.lean",
+      "file_b": "BombieriLangHypersurface.lean",
+      "shared_count": 13,
+      "jaccard": 0.186,
+      "shared_defs": [
+        "AlgOfSize",
+        "Bounded",
+        "Exceptional",
+        "FromEquations",
+        "HasTrdeg",
+        "IndependentRatios",
+        "IsDivisorial",
+        "IsGeneralType",
+        "IsRegularOn",
+        "PluriForm",
+        "QuotOfSize",
+        "WithForms"
+      ]
+    },
+    {
+      "file_a": "EffectiveFaltingsCosets.lean",
+      "file_b": "FueterPolyaConjecture.lean",
+      "shared_count": 12,
+      "jaccard": 0.105,
+      "shared_defs": [
+        "auxiliaryConstant",
+        "blockSize",
+        "comparisonConstant",
+        "comparisonConstantDiagonal",
+        "constantC",
+        "constantH",
+        "constantM",
+        "constantSizeC",
+        "constantZero",
+        "derivativeConstant",
+        "normFormConstant",
+        "primitiveElementConstant"
+      ]
+    },
+    {
+      "file_a": "UniformMordellCount.lean",
+      "file_b": "UniformMordellCountSharp.lean",
+      "shared_count": 9,
+      "jaccard": 0.474,
+      "shared_defs": [
+        "Point",
+        "SmoothCurve",
+        "SmoothCurve.constants",
+        "SmoothCurve.formsOn",
+        "SmoothCurve.localRing",
+        "UniformPoints",
+        "field",
+        "forms",
+        "genus"
+      ]
+    },
+    {
+      "file_a": "SharpMordellConjecture.lean",
+      "file_b": "UniformMordellCount.lean",
+      "shared_count": 9,
+      "jaccard": 0.07,
+      "shared_defs": [
+        "Point",
+        "SmoothCurve",
+        "SmoothCurve.constants",
+        "SmoothCurve.formsOn",
+        "SmoothCurve.localRing",
+        "field",
+        "forms",
+        "genus",
+        "jump"
+      ]
+    },
+    {
+      "file_a": "EffectiveShafarevich.lean",
+      "file_b": "SharpMordellConjecture.lean",
+      "shared_count": 9,
+      "jaccard": 0.069,
+      "shared_defs": [
+        "HasGoodReduction",
+        "IsGoodOutside",
+        "SmoothCurve",
+        "SmoothCurve.constants",
+        "SmoothCurve.formsOn",
+        "SmoothCurve.localRing",
+        "field",
+        "forms",
+        "genus"
+      ]
+    },
+    {
+      "file_a": "EffectiveMordell.lean",
+      "file_b": "EffectiveShafarevich.lean",
+      "shared_count": 8,
+      "jaccard": 0.381,
+      "shared_defs": [
+        "SmoothCurve",
+        "SmoothCurve.constants",
+        "SmoothCurve.formsOn",
+        "SmoothCurve.localRing",
+        "absoluteLogHeight",
+        "field",
+        "forms",
+        "genus"
+      ]
+    },
+    {
+      "file_a": "EffectiveShafarevich.lean",
+      "file_b": "UniformMordellCountSharp.lean",
+      "shared_count": 8,
+      "jaccard": 0.364,
+      "shared_defs": [
+        "SmoothCurve",
+        "SmoothCurve.constants",
+        "SmoothCurve.formsOn",
+        "SmoothCurve.localRing",
+        "absoluteLogHeight",
+        "field",
+        "forms",
+        "genus"
+      ]
+    },
+    {
+      "file_a": "EffectiveMordell.lean",
+      "file_b": "UniformMordellCountSharp.lean",
+      "shared_count": 8,
+      "jaccard": 0.32,
+      "shared_defs": [
+        "SmoothCurve",
+        "SmoothCurve.constants",
+        "SmoothCurve.formsOn",
+        "SmoothCurve.localRing",
+        "absoluteLogHeight",
+        "field",
+        "forms",
+        "genus"
+      ]
+    },
+    {
+      "file_a": "BogomolovMiyaokaYau.lean",
+      "file_b": "UniformMordellCountSharp.lean",
+      "shared_count": 8,
+      "jaccard": 0.143,
+      "shared_defs": [
+        "IsModel",
+        "SmoothCurve",
+        "SmoothCurve.constants",
+        "SmoothCurve.formsOn",
+        "SmoothCurve.localRing",
+        "field",
+        "forms",
+        "genus"
+      ]
+    },
+    {
+      "file_a": "SharpMordellConjecture.lean",
+      "file_b": "UniformMordellCountSharp.lean",
+      "shared_count": 8,
+      "jaccard": 0.059,
+      "shared_defs": [
+        "Point",
+        "SmoothCurve",
+        "SmoothCurve.constants",
+        "SmoothCurve.formsOn",
+        "SmoothCurve.localRing",
+        "field",
+        "forms",
+        "genus"
+      ]
+    },
+    {
+      "file_a": "EffectiveShafarevich.lean",
+      "file_b": "UniformMordellCount.lean",
+      "shared_count": 7,
+      "jaccard": 0.412,
+      "shared_defs": [
+        "SmoothCurve",
+        "SmoothCurve.constants",
+        "SmoothCurve.formsOn",
+        "SmoothCurve.localRing",
+        "field",
+        "forms",
+        "genus"
+      ]
+    },
+    {
+      "file_a": "EffectiveMordell.lean",
+      "file_b": "UniformMordellCount.lean",
+      "shared_count": 7,
+      "jaccard": 0.35,
+      "shared_defs": [
+        "SmoothCurve",
+        "SmoothCurve.constants",
+        "SmoothCurve.formsOn",
+        "SmoothCurve.localRing",
+        "field",
+        "forms",
+        "genus"
+      ]
+    },
+    {
+      "file_a": "BogomolovMiyaokaYau.lean",
+      "file_b": "UniformMordellCount.lean",
+      "shared_count": 7,
+      "jaccard": 0.137,
+      "shared_defs": [
+        "SmoothCurve",
+        "SmoothCurve.constants",
+        "SmoothCurve.formsOn",
+        "SmoothCurve.localRing",
+        "field",
+        "forms",
+        "genus"
+      ]
+    },
+    {
+      "file_a": "BogomolovMiyaokaYau.lean",
+      "file_b": "EffectiveShafarevich.lean",
+      "shared_count": 7,
+      "jaccard": 0.132,
+      "shared_defs": [
+        "SmoothCurve",
+        "SmoothCurve.constants",
+        "SmoothCurve.formsOn",
+        "SmoothCurve.localRing",
+        "field",
+        "forms",
+        "genus"
+      ]
+    },
+    {
+      "file_a": "BogomolovMiyaokaYau.lean",
+      "file_b": "EffectiveMordell.lean",
+      "shared_count": 7,
+      "jaccard": 0.125,
+      "shared_defs": [
+        "SmoothCurve",
+        "SmoothCurve.constants",
+        "SmoothCurve.formsOn",
+        "SmoothCurve.localRing",
+        "field",
+        "forms",
+        "genus"
+      ]
+    },
+    {
+      "file_a": "SkolemPositivity.lean",
+      "file_b": "SkolemProblem.lean",
+      "shared_count": 7,
+      "jaccard": 0.125,
+      "shared_defs": [
+        "IsLinearRecurrence",
+        "IsSimpleList",
+        "listRecurrence",
+        "recurrenceCharPoly",
+        "recurrenceStep",
+        "skolemPeriod",
+        "torsionBound"
+      ]
+    },
+    {
+      "file_a": "EffectiveMordell.lean",
+      "file_b": "SharpMordellConjecture.lean",
+      "shared_count": 7,
+      "jaccard": 0.051,
+      "shared_defs": [
+        "SmoothCurve",
+        "SmoothCurve.constants",
+        "SmoothCurve.formsOn",
+        "SmoothCurve.localRing",
+        "field",
+        "forms",
+        "genus"
+      ]
+    },
+    {
+      "file_a": "EffectiveMordell.lean",
+      "file_b": "MordellPlaneCurves.lean",
+      "shared_count": 5,
+      "jaccard": 0.294,
+      "shared_defs": [
+        "AlgebraicNumbers",
+        "Genus",
+        "HasLargeHeight",
+        "Place",
+        "absoluteLogHeight"
+      ]
+    }
+  ],
+  "exact_clones_sample": [
+    {
+      "key": "039bc63507f8fdd1",
+      "name": "DegreeBelow",
+      "kind": "def",
+      "occurrences": [
+        {
+          "file": "HeightConjecture.lean",
+          "kind": "def",
+          "name": "DegreeBelow",
+          "line": 196
+        },
+        {
+          "file": "LangSilvermanConjecture.lean",
+          "kind": "def",
+          "name": "DegreeBelow",
+          "line": 249
+        }
+      ]
+    },
+    {
+      "key": "0413419d1cc7970b",
+      "name": "localRing",
+      "kind": "def",
+      "occurrences": [
+        {
+          "file": "HeightConjecture.lean",
+          "kind": "def",
+          "name": "localRing",
+          "line": 185
+        },
+        {
+          "file": "LangSilvermanConjecture.lean",
+          "kind": "def",
+          "name": "localRing",
+          "line": 238
+        }
+      ]
+    },
+    {
+      "key": "0586c19a15cde15b",
+      "name": "HasCuspAtOrigin",
+      "kind": "def",
+      "occurrences": [
+        {
+          "file": "SzpiroConjecture.lean",
+          "kind": "def",
+          "name": "HasCuspAtOrigin",
+          "line": 121
+        },
+        {
+          "file": "SzpiroConjectureSharp.lean",
+          "kind": "def",
+          "name": "HasCuspAtOrigin",
+          "line": 162
+        }
+      ]
+    },
+    {
+      "key": "06837df7bb6912c1",
+      "name": "SmoothCurve.formsOn",
+      "kind": "def",
+      "occurrences": [
+        {
+          "file": "BogomolovMiyaokaYau.lean",
+          "kind": "def",
+          "name": "SmoothCurve.formsOn",
+          "line": 15
+        },
+        {
+          "file": "EffectiveMordell.lean",
+          "kind": "def",
+          "name": "SmoothCurve.formsOn",
+          "line": 62
+        },
+        {
+          "file": "EffectiveShafarevich.lean",
+          "kind": "def",
+          "name": "SmoothCurve.formsOn",
+          "line": 42
+        },
+        {
+          "file": "SharpMordellConjecture.lean",
+          "kind": "def",
+          "name": "SmoothCurve.formsOn",
+          "line": 241
+        },
+        {
+          "file": "UniformMordellCount.lean",
+          "kind": "def",
+          "name": "SmoothCurve.formsOn",
+          "line": 27
+        },
+        {
+          "file": "UniformMordellCountSharp.lean",
+          "kind": "def",
+          "name": "SmoothCurve.formsOn",
+          "line": 55
+        }
+      ]
+    },
+    {
+      "key": "0850aee57011d80d",
+      "name": "Place",
+      "kind": "def",
+      "occurrences": [
+        {
+          "file": "EffectiveMordell.lean",
+          "kind": "def",
+          "name": "Place",
+          "line": 29
+        },
+        {
+          "file": "EffectiveMordellSharp.lean",
+          "kind": "def",
+          "name": "Place",
+          "line": 53
+        },
+        {
+          "file": "MordellPlaneCurves.lean",
+          "kind": "def",
+          "name": "Place",
+          "line": 38
+        }
+      ]
+    },
+    {
+      "key": "08f649c69f50ca01",
+      "name": "AlgOfSize",
+      "kind": "def",
+      "occurrences": [
+        {
+          "file": "BombieriLangConjecture.lean",
+          "kind": "def",
+          "name": "AlgOfSize",
+          "line": 19
+        },
+        {
+          "file": "BombieriLangHeights.lean",
+          "kind": "def",
+          "name": "AlgOfSize",
+          "line": 19
+        },
+        {
+          "file": "BombieriLangHypersurface.lean",
+          "kind": "def",
+          "name": "AlgOfSize",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "key": "0a5846c7c3cca5af",
+      "name": "AbelianVariety.Charts.IsLawOn",
+      "kind": "def",
+      "occurrences": [
+        {
+          "file": "EffectiveFaltings.lean",
+          "kind": "def",
+          "name": "AbelianVariety.Charts.IsLawOn",
+          "line": 89
+        },
+        {
+          "file": "EffectiveFaltingsCosets.lean",
+          "kind": "def",
+          "name": "AbelianVariety.Charts.IsLawOn",
+          "line": 293
+        }
+      ]
+    },
+    {
+      "key": "0c57c76d044c5c77",
+      "name": "jump",
+      "kind": "def",
+      "occurrences": [
+        {
+          "file": "EffectiveFaltingsCosets.lean",
+          "kind": "def",
+          "name": "jump",
+          "line": 65
+        },
+        {
+          "file": "SharpMordellConjecture.lean",
+          "kind": "def",
+          "name": "jump",
+          "line": 12
+        },
+        {
+          "file": "UniformMordellCount.lean",
+          "kind": "def",
+          "name": "jump",
+          "line": 12
+        }
+      ]
+    },
+    {
+      "key": "0c6525f1c0fce4fe",
+      "name": "periodPoints",
+      "kind": "def",
+      "occurrences": [
+        {
+          "file": "ZilberPinkConjecture.lean",
+          "kind": "def",
+          "name": "periodPoints",
+          "line": 28
+        },
+        {
+          "file": "ZilberPinkHeights.lean",
+          "kind": "def",
+          "name": "periodPoints",
+          "line": 28
+        }
+      ]
+    },
+    {
+      "key": "14146cc029ea193e",
+      "name": "IsFrame",
+      "kind": "def",
+      "occurrences": [
+        {
+          "file": "ZilberPinkConjecture.lean",
+          "kind": "def",
+          "name": "IsFrame",
+          "line": 39
+        },
+        {
+          "file": "ZilberPinkHeights.lean",
+          "kind": "def",
+          "name": "IsFrame",
+          "line": 39
+        }
+      ]
+    },
+    {
+      "key": "17a78f5322cf7d52",
+      "name": "domain",
+      "kind": "def",
+      "occurrences": [
+        {
+          "file": "ZilberPinkConjecture.lean",
+          "kind": "def",
+          "name": "domain",
+          "line": 75
+        },
+        {
+          "file": "ZilberPinkHeights.lean",
+          "kind": "def",
+          "name": "domain",
+          "line": 71
+        }
+      ]
+    },
+    {
+      "key": "18bf7aaeb5d50a1a",
+      "name": "listRecurrence",
+      "kind": "def",
+      "occurrences": [
+        {
+          "file": "SkolemPositivity.lean",
+          "kind": "def",
+          "name": "listRecurrence",
+          "line": 51
+        },
+        {
+          "file": "SkolemProblem.lean",
+          "kind": "def",
+          "name": "listRecurrence",
+          "line": 144
+        }
+      ]
+    },
+    {
+      "key": "1db0d0e06f402915",
+      "name": "IsLogOn",
+      "kind": "def",
+      "occurrences": [
+        {
+          "file": "BombieriLangConjecture.lean",
+          "kind": "def",
+          "name": "IsLogOn",
+          "line": 196
+        },
+        {
+          "file": "BombieriLangHeights.lean",
+          "kind": "def",
+          "name": "IsLogOn",
+          "line": 260
+        }
+      ]
+    },
+    {
+      "key": "1e3962749ec07c0f",
+      "name": "multipliers",
+      "kind": "def",
+      "occurrences": [
+        {
+          "file": "HeightConjecture.lean",
+          "kind": "def",
+          "name": "multipliers",
+          "line": 189
+        },
+        {
+          "file": "LangSilvermanConjecture.lean",
+          "kind": "def",
+          "name": "multipliers",
+          "line": 242
+        }
+      ]
+    },
+    {
+      "key": "1eb1e2c4e43ed36d",
+      "name": "AbelianVariety",
+      "kind": "structure",
+      "occurrences": [
+        {
+          "file": "EffectiveFaltings.lean",
+          "kind": "structure",
+          "name": "AbelianVariety",
+          "line": 18
+        },
+        {
+          "file": "EffectiveFaltingsCosets.lean",
+          "kind": "structure",
+          "name": "AbelianVariety",
+          "line": 18
+        },
+        {
+          "file": "TorsionConjecture.lean",
+          "kind": "structure",
+          "name": "AbelianVariety",
+          "line": 17
+        }
+      ]
+    },
+    {
+      "key": "204532ede77c100d",
+      "name": "KodairaSymbol.componentCount",
+      "kind": "def",
+      "occurrences": [
+        {
+          "file": "SzpiroConjecture.lean",
+          "kind": "def",
+          "name": "KodairaSymbol.componentCount",
+          "line": 105
+        },
+        {
+          "file": "SzpiroConjectureSharp.lean",
+          "kind": "def",
+          "name": "KodairaSymbol.componentCount",
+          "line": 146
+        }
+      ]
+    },
+    {
+      "key": "238cf6b18a177168",
+      "name": "PluriForm",
+      "kind": "abbrev",
+      "occurrences": [
+        {
+          "file": "BombieriLangConjecture.lean",
+          "kind": "abbrev",
+          "name": "PluriForm",
+          "line": 77
+        },
+        {
+          "file": "BombieriLangHeights.lean",
+          "kind": "abbrev",
+          "name": "PluriForm",
+          "line": 40
+        },
+        {
+          "file": "BombieriLangHypersurface.lean",
+          "kind": "abbrev",
+          "name": "PluriForm",
+          "line": 66
+        }
+      ]
+    },
+    {
+      "key": "242ce64e6383713d",
+      "name": "Exceptional",
+      "kind": "def",
+      "occurrences": [
+        {
+          "file": "BombieriLangConjecture.lean",
+          "kind": "def",
+          "name": "Exceptional",
+          "line": 16
+        },
+        {
+          "file": "BombieriLangHeights.lean",
+          "kind": "def",
+          "name": "Exceptional",
+          "line": 16
+        },
+        {
+          "file": "BombieriLangHypersurface.lean",
+          "kind": "def",
+          "name": "Exceptional",
+          "line": 16
+        },
+        {
+          "file": "EffectiveFaltingsCosets.lean",
+          "kind": "def",
+          "name": "Exceptional",
+          "line": 70
+        },
+        {
+          "file": "VojtaConjecture.lean",
+          "kind": "def",
+          "name": "Exceptional",
+          "line": 25
+        }
+      ]
+    },
+    {
+      "key": "2435d75d9ecd85ce",
+      "name": "blockSize",
+      "kind": "def",
+      "occurrences": [
+        {
+          "file": "EffectiveFaltingsCosets.lean",
+          "kind": "def",
+          "name": "blockSize",
+          "line": 367
+        },
+        {
+          "file": "FueterPolyaConjecture.lean",
+          "kind": "def",
+          "name": "blockSize",
+          "line": 93
+        }
+      ]
+    },
+    {
+      "key": "25b36ff58eedc776",
+      "name": "IsDualising",
+      "kind": "def",
+      "occurrences": [
+        {
+          "file": "BogomolovMiyaokaYau.lean",
+          "kind": "def",
+          "name": "IsDualising",
+          "line": 108
+        },
+        {
+          "file": "SharpMordellConjecture.lean",
+          "kind": "def",
+          "name": "IsDualising",
+          "line": 465
+        }
+      ]
+    },
+    {
+      "key": "26f684fee3a76c4f",
+      "name": "defect",
+      "kind": "def",
+      "occurrences": [
+        {
+          "file": "ZilberPinkConjecture.lean",
+          "kind": "def",
+          "name": "defect",
+          "line": 82
+        },
+        {
+          "file": "ZilberPinkHeights.lean",
+          "kind": "def",
+          "name": "defect",
+          "line": 78
+        }
+      ]
+    },
+    {
+      "key": "270628cd666b72c9",
+      "name": "IsInertiaAt",
+      "kind": "def",
+      "occurrences": [
+        {
+          "file": "HeightConjecture.lean",
+          "kind": "def",
+          "name": "IsInertiaAt",
+          "line": 116
+        },
+        {
+          "file": "LangSilvermanConjecture.lean",
+          "kind": "def",
+          "name": "IsInertiaAt",
+          "line": 169
+        }
+      ]
+    },
+    {
+      "key": "298f3e716ad7e7e1",
+      "name": "HasValue",
+      "kind": "def",
+      "occurrences": [
+        {
+          "file": "BogomolovMiyaokaYau.lean",
+          "kind": "def",
+          "name": "HasValue",
+          "line": 75
+        },
+        {
+          "file": "SharpMordellConjecture.lean",
+          "kind": "def",
+          "name": "HasValue",
+          "line": 418
+        }
+      ]
+    },
+    {
+      "key": "2e470ac3f1dbf3e7",
+      "name": "spanOver",
+      "kind": "def",
+      "occurrences": [
+        {
+          "file": "ZilberPinkConjecture.lean",
+          "kind": "def",
+          "name": "spanOver",
+          "line": 157
+        },
+        {
+          "file": "ZilberPinkHeights.lean",
+          "kind": "def",
+          "name": "spanOver",
+          "line": 118
+        }
+      ]
+    },
+    {
+      "key": "2f5a6735c5969dbb",
+      "name": "HasGoodReduction",
+      "kind": "def",
+      "occurrences": [
+        {
+          "file": "EffectiveShafarevich.lean",
+          "kind": "def",
+          "name": "HasGoodReduction",
+          "line": 75
+        },
+        {
+          "file": "SharpMordellConjecture.lean",
+          "kind": "def",
+          "name": "HasGoodReduction",
+          "line": 276
+        }
+      ]
+    },
+    {
+      "key": "32bb48e106b50d25",
+      "name": "Comp",
+      "kind": "def",
+      "occurrences": [
+        {
+          "file": "ZilberPinkConjecture.lean",
+          "kind": "def",
+          "name": "Comp",
+          "line": 258
+        },
+        {
+          "file": "ZilberPinkHeights.lean",
+          "kind": "def",
+          "name": "Comp",
+          "line": 219
+        }
+      ]
+    },
+    {
+      "key": "3564afcd6387c6f6",
+      "name": "geometricPoints",
+      "kind": "abbrev",
+      "occurrences": [
+        {
+          "file": "HeightConjecture.lean",
+          "kind": "abbrev",
+          "name": "geometricPoints",
+          "line": 110
+        },
+        {
+          "file": "LangSilvermanConjecture.lean",
+          "kind": "abbrev",
+          "name": "geometricPoints",
+          "line": 163
+        }
+      ]
+    },
+    {
+      "key": "386d4ad55398bb56",
+      "name": "recurrenceCharPoly",
+      "kind": "def",
+      "occurrences": [
+        {
+          "file": "SkolemPositivity.lean",
+          "kind": "def",
+          "name": "recurrenceCharPoly",
+          "line": 19
+        },
+        {
+          "file": "SkolemProblem.lean",
+          "kind": "def",
+          "name": "recurrenceCharPoly",
+          "line": 50
+        }
+      ]
+    },
+    {
+      "key": "3aa78fd0cea2b2a6",
+      "name": "BinaryPolynomial",
+      "kind": "abbrev",
+      "occurrences": [
+        {
+          "file": "FueterPolyaConjecture.lean",
+          "kind": "abbrev",
+          "name": "BinaryPolynomial",
+          "line": 15
+        },
+        {
+          "file": "PolynomialValues.lean",
+          "kind": "abbrev",
+          "name": "BinaryPolynomial",
+          "line": 13
+        }
+      ]
+    },
+    {
+      "key": "3bfbe2b2bc62cd74",
+      "name": "HasCoefficientOrders",
+      "kind": "def",
+      "occurrences": [
+        {
+          "file": "SzpiroConjecture.lean",
+          "kind": "def",
+          "name": "HasCoefficientOrders",
+          "line": 117
+        },
+        {
+          "file": "SzpiroConjectureSharp.lean",
+          "kind": "def",
+          "name": "HasCoefficientOrders",
+          "line": 158
+        }
+      ]
+    }
+  ]
+}

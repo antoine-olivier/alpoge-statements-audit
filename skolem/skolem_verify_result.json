@@ -1,0 +1,214 @@
+{
+ "n_verified": 11001,
+ "n_ok": 11001,
+ "n_false_certificates": 0,
+ "by_order": {
+  "3": {
+   "checked": 4001,
+   "ok": 4001
+  },
+  "4": {
+   "checked": 3500,
+   "ok": 3500
+  },
+  "5": {
+   "checked": 3500,
+   "ok": 3500
+  }
+ },
+ "failures": [],
+ "frontier_zero_lists_checked": 0,
+ "frontier_zero_lists_ok": 0,
+ "selftest": [
+  {
+   "name": "berstel_certifie_6_zeros",
+   "pass": true,
+   "detail": "zeros=[0, 1, 4, 6, 13, 52]"
+  },
+  {
+   "name": "berstel_sans_zero_52",
+   "pass": true,
+   "detail": "rejete : zeros naturels annonces != zeros reels sur [0,2000]"
+  },
+  {
+   "name": "berstel_zero_faux_5",
+   "pass": true,
+   "detail": "rejete : listes de zeros non triees/uniques"
+  },
+  {
+   "name": "berstel_degre_plus1",
+   "pass": true,
+   "detail": "rejete : degre Strassmann 3, annonce 4, zeros entiers verifies 3 (n0=0 S=13)"
+  },
+  {
+   "name": "berstel_degre_moins1",
+   "pass": true,
+   "detail": "rejete : degre Strassmann 3, annonce 2, zeros entiers verifies 3 (n0=0 S=13)"
+  },
+  {
+   "name": "berstel_L_plus1",
+   "pass": true,
+   "detail": "rejete : M^L != I mod p^e"
+  },
+  {
+   "name": "berstel_K_trop_petit",
+   "pass": true,
+   "detail": "rejete : precision K insuffisante (tous les c_j = 0 mod p^K)"
+  },
+  {
+   "name": "berstel_feuille_retiree",
+   "pass": true,
+   "detail": "rejete : disque non couvert (profondeur) n0=6 S=85293"
+  },
+  {
+   "name": "berstel_p_divise_ak",
+   "pass": true,
+   "detail": "rejete : p divise a_k"
+  },
+  {
+   "name": "berstel_p_non_premier",
+   "pass": true,
+   "detail": "rejete : p non premier"
+  },
+  {
+   "name": "berstel_plage_zero_tronquee",
+   "pass": true,
+   "detail": "rejete : zero hors plage annoncee"
+  },
+  {
+   "name": "berstel_S_incoherent",
+   "pass": true,
+   "detail": "rejete : disque non couvert (profondeur) n0=0 S=85293"
+  },
+  {
+   "name": "berstel_pas_de_feuilles",
+   "pass": true,
+   "detail": "rejete : disque non couvert (profondeur) n0=0 S=85293"
+  },
+  {
+   "name": "padic_seul_berstel_sans_52",
+   "pass": true,
+   "detail": "rejete par la couche p-adique : degre Strassmann 3, annonce 3, zeros entiers verifies 2 (n0=0 S=13)"
+  },
+  {
+   "name": "padic_seul_berstel_sans_13",
+   "pass": true,
+   "detail": "rejete par la couche p-adique : degre Strassmann 3, annonce 3, zeros entiers verifies 2 (n0=0 S=13)"
+  },
+  {
+   "name": "padic_seul_berstel_sans_0",
+   "pass": true,
+   "detail": "rejete par la couche p-adique : degre Strassmann 3, annonce 3, zeros entiers verifies 2 (n0=0 S=13)"
+  },
+  {
+   "name": "padic_seul_berstel_troncature_n40",
+   "pass": true,
+   "detail": "rejete par la couche p-adique : degre Strassmann 3, annonce 3, zeros entiers verifies 2 (n0=0 S=13)"
+  },
+  {
+   "name": "berstel_troncature_n40_crible",
+   "pass": true,
+   "detail": "rejete : ZERO NATUREL AU-DELA DE LA PLAGE (>40) : certificat FAUX"
+  },
+  {
+   "name": "forges_frontiere_tous_rejetes",
+   "pass": true,
+   "detail": "0/0 rejetes"
+  },
+  {
+   "name": "k3-00000_zero_retire",
+   "pass": true,
+   "detail": "rejete : zeros naturels annonces != zeros reels sur [0,2000]"
+  },
+  {
+   "name": "k3-00000_L_plus1",
+   "pass": true,
+   "detail": "rejete : M^L != I mod p^e"
+  },
+  {
+   "name": "k3-00005_zero_retire",
+   "pass": true,
+   "detail": "rejete : zeros naturels annonces != zeros reels sur [0,2000]"
+  },
+  {
+   "name": "k3-00005_L_plus1",
+   "pass": true,
+   "detail": "rejete : M^L != I mod p^e"
+  },
+  {
+   "name": "k3-00006_zero_retire",
+   "pass": true,
+   "detail": "rejete : zeros naturels annonces != zeros reels sur [0,2000]"
+  },
+  {
+   "name": "k3-00006_L_plus1",
+   "pass": true,
+   "detail": "rejete : M^L != I mod p^e"
+  },
+  {
+   "name": "k3-00001_zero_invente",
+   "pass": true,
+   "detail": "rejete : zeros naturels annonces != zeros reels sur [0,2000]"
+  },
+  {
+   "name": "k3-00002_zero_invente",
+   "pass": true,
+   "detail": "rejete : zeros naturels annonces != zeros reels sur [0,2000]"
+  },
+  {
+   "name": "k5-01925_zero_negatif_retire",
+   "pass": true,
+   "detail": "rejete : zeros negatifs annonces != zeros reels"
+  },
+  {
+   "name": "k5-01925_padic_zero_negatif_retire",
+   "pass": true,
+   "detail": "rejete par la couche p-adique : degre Strassmann 1, annonce 1, zeros entiers verifies 0 (n0=2421 S=2440)"
+  },
+  {
+   "name": "k5-01925_zero_negatif_invente",
+   "pass": true,
+   "detail": "rejete : zeros negatifs annonces != zeros reels"
+  },
+  {
+   "name": "k5-01925_padic_zero_negatif_invente",
+   "pass": true,
+   "detail": "rejete par la couche p-adique : zero negatif annonce faux n=-1"
+  },
+  {
+   "name": "k5-01925_zeros_negatifs_decroissants",
+   "pass": true,
+   "detail": "rejete : listes de zeros non triees/uniques"
+  },
+  {
+   "name": "k3-00772_zero_negatif_retire",
+   "pass": true,
+   "detail": "rejete : zeros negatifs annonces != zeros reels"
+  },
+  {
+   "name": "k3-00772_padic_zero_negatif_retire",
+   "pass": true,
+   "detail": "rejete par la couche p-adique : degre Strassmann 1, annonce 1, zeros entiers verifies 0 (n0=89 S=93)"
+  },
+  {
+   "name": "k3-00772_zero_negatif_invente",
+   "pass": true,
+   "detail": "rejete : zeros negatifs annonces != zeros reels"
+  },
+  {
+   "name": "k3-00772_padic_zero_negatif_invente",
+   "pass": true,
+   "detail": "rejete par la couche p-adique : zero negatif annonce faux n=-3"
+  },
+  {
+   "name": "k3-00772_zeros_negatifs_decroissants",
+   "pass": true,
+   "detail": "rejete : listes de zeros non triees/uniques"
+  }
+ ],
+ "selftest_all_pass": true,
+ "ext": 50000,
+ "time_wall_s": 305.2,
+ "time_cpu_sum_s": 3649.8,
+ "workers": 12
+}

@@ -1,0 +1,62 @@
+{
+  "protocol": "Clean-room twin (blind, hashed before archive opening)",
+  "sealed_at_utc": "2026-12-08T09:20:13.586118+00:00",
+  "timestamp_source": "python datetime.now(timezone.utc)",
+  "archive_statements_only_tar_gz": "never downloaded, read, searched or opened by this session",
+  "network": "none used",
+  "files": [
+    {
+      "file": "AbcQ.lean",
+      "bytes": 4161,
+      "sha256": "896c9fe597b9443f402b1e138ab6b9123f6168563e0f865b0668dd4506a0d6ec",
+      "line_endings": "LF"
+    },
+    {
+      "file": "SzpiroQ.lean",
+      "bytes": 3923,
+      "sha256": "100e8644c20e05c089e267b4c389fee8ba8e1c721213d8c491fabd0162d89ef4",
+      "line_endings": "LF"
+    },
+    {
+      "file": "RothEffectiveQ.lean",
+      "bytes": 5092,
+      "sha256": "f45143530dd11044fbc783078796d329fa6e5d5441de157a76af8bd374c34189",
+      "line_endings": "LF"
+    },
+    {
+      "file": "SkolemDecidable.lean",
+      "bytes": 4092,
+      "sha256": "bc174029a23bdeca847ecce376c5912e3c48dc8217336ad934f618d0ba168922",
+      "line_endings": "LF"
+    },
+    {
+      "file": "ArtinPrimitiveRoot.lean",
+      "bytes": 4866,
+      "sha256": "4d2c741ba38e6dafc8515089b71dcce76fde5be063e3b9390f3158e050a14a18",
+      "line_endings": "LF"
+    }
+  ],
+  "readme": {
+    "file": "README_CLEANROOM.md",
+    "bytes": 3859,
+    "sha256": "fc5f6fb447ce04425c77c9125918afb74ae0b511b8c2e9797d3e2da65068f8e7",
+    "line_endings": "LF",
+    "note": "local WSL project name redacted for public release; 5 sealed .lean files are byte-identical to sealed_at_utc"
+  },
+  "typecheck": {
+    "status": "PASS",
+    "files_ok": "5/5",
+    "errors": 0,
+    "warnings": 0,
+    "sorry": 0,
+    "extra_axioms": 0,
+    "print_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "lean": "leanprover/lean4:v4.34.0-rc2",
+    "mathlib": "prebuilt Mathlib oleans at rev bbcd1968ee6950abe88b85dba6995da346c4b2a8 (Lean v4.34.0-rc2)",
+    "method": "lean --stdin with LEAN_PATH on prebuilt Mathlib oleans"
+  }
+}

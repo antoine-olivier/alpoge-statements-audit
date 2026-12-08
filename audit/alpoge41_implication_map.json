@@ -1,0 +1,205 @@
+{
+  "schema": "alpoge41-implication-map-v1",
+  "generated_date": "2026-12-08",
+  "archive_sha256": "8320c39d8c43ba74d4ba5d3b2e3bb87a6340764d1c2e5d923d3f99f848636796",
+  "toolchain": "leanprover/lean4:v4.34.0-rc2 (Mathlib bbcd1968ee6950abe88b85dba6995da346c4b2a8)",
+  "cleanroom_bridges_kernel_verified": [
+    {
+      "id": "CR-1",
+      "direction": "theirs_imp_ours",
+      "from": "AbcInequalityRationals.AbcInequality",
+      "to": "CleanRoom.Abc.AbcConjecture",
+      "lean_file": "lean/Bridge_Abc.lean",
+      "status": "PROVED_KERNEL_0_SORRY",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "CR-2",
+      "direction": "iff",
+      "from": "SkolemProblem.SkolemDecidable",
+      "to": "CleanRoom.Skolem.SkolemComputable",
+      "lean_file": "lean/Bridge_Skolem.lean",
+      "status": "PROVED_KERNEL_0_SORRY",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "intra_corpus_bridges": [
+    {
+      "id": "I1",
+      "direction": "implication",
+      "from": "UniformMordellCountSharp.Statement",
+      "to": "UniformMordellCount.Statement",
+      "full_file_corollary": true,
+      "lean_file": "lean/Bridge_I1_UniformMordellCountSharp_UniformMordellCount.lean",
+      "status": "PROVED_KERNEL_0_SORRY",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "I2",
+      "direction": "iff_and_implication",
+      "from": "EffectiveMordell.Statement (and Plane ↔ MordellPlaneCurves)",
+      "to": "MordellPlaneCurves.Statement",
+      "full_file_corollary": true,
+      "lean_file": "lean/Bridge_I2_EffectiveMordell_MordellPlaneCurves.lean",
+      "status": "PROVED_KERNEL_0_SORRY",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "I3",
+      "direction": "implication",
+      "from": "EffectiveFaltingsCosets.Statement",
+      "to": "EffectiveFaltings.Statement",
+      "full_file_corollary": true,
+      "lean_file": "lean/Bridge_I3_EffectiveFaltingsCosets_EffectiveFaltings.lean",
+      "status": "PROVED_KERNEL_0_SORRY",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "I4",
+      "direction": "implication",
+      "from": "SzpiroConjectureSharp.Statement",
+      "to": "SzpiroConjecture.OverRationals",
+      "full_file_corollary": false,
+      "lean_file": "lean/Bridge_I4_SzpiroSharp_Szpiro.lean",
+      "status": "PROVED_KERNEL_0_SORRY",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "I5",
+      "direction": "implication",
+      "from": "AbcInequalityRelative.Statement",
+      "to": "AbcInequalityFields.Statement",
+      "full_file_corollary": true,
+      "mechanism": "AbcRelativeFixedDegree at k=Q yields SharpInequalityFixedDegree (identical constant); SharpInequalityFixedDegree implies SharpInequalityAllDegrees (d=0 vacuous, d>=1 monotone); SlopeOneExplicit implies InequalityFixedDegree",
+      "lean_file": "lean/Bridge_I5_AbcRelative_AbcFields.lean",
+      "status": "PROVED_KERNEL_0_SORRY",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "theorems": [
+        "IntraBridges.I5.relFixed_to_sharpFixed",
+        "IntraBridges.I5.sharpFixed_to_sharpAll",
+        "IntraBridges.I5.slopeOne_to_ineq",
+        "IntraBridges.I5.relative_to_fields"
+      ]
+    },
+    {
+      "id": "I6",
+      "direction": "implication",
+      "from": "BombieriLangHypersurface.Statement (WithForms ∧ SizedDataExist)",
+      "to": "BombieriLangConjecture.BombieriLang",
+      "full_file_corollary": false,
+      "mechanism": "SizedDataExist supplies BigDivisorial data; OneHypersurface produces homogeneous Psi not in V.ideal vanishing on all F-points, witnessing V.PointsNotDense F",
+      "lean_file": "lean/Bridge_I6_BombieriLangHypersurface_BombieriLang.lean",
+      "status": "PROVED_KERNEL_0_SORRY",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "theorems": [
+        "IntraBridges.I6.withForms_sizedData_to_bombieriLang",
+        "IntraBridges.I6.statement_to_bombieriLang"
+      ]
+    }
+  ],
+  "sharpness_mutants_and_guards_kernel_verified": [
+    {
+      "id": "M1",
+      "target": "AbcInequalityRationals.NaturalInequalityAt",
+      "lean_file": "lean/Mutant_Abc.lean",
+      "refuted_mutations": [
+        "DROP_COPRIME",
+        "EPS_TO_ZERO"
+      ],
+      "status": "PROVED_KERNEL_0_SORRY"
+    },
+    {
+      "id": "M2",
+      "target": "FueterPolyaExplicit.InjectiveFrom",
+      "lean_file": "lean/Mutant_FueterPolya.lean",
+      "refuted_mutations": [
+        "DROP_ODD",
+        "DROP_LOWER_BOUND_AT_N3"
+      ],
+      "status": "PROVED_KERNEL_0_SORRY"
+    },
+    {
+      "id": "G1",
+      "target": "SkolemProblem.SkolemBound / SkolemDecidable",
+      "lean_file": "lean/Shortcut_01_SkolemProblem.lean",
+      "result": "Classical ∃ B and DecidablePred are free; Alpoge blocks both via closed-form skolemExplicit and ComputablePred",
+      "status": "PROVED_KERNEL_0_SORRY"
+    },
+    {
+      "id": "H1",
+      "target": "Mathlib.Height.logHeight₁",
+      "lean_file": "lean/HeightNormalization.lean",
+      "result": "Proved RELATIVE (logHeight₁ (n:K) = finrank Q K * log n); dividing by finrank Q K recovers field-independent absolute height",
+      "status": "PROVED_KERNEL_0_SORRY"
+    }
+  ],
+  "edge_case_verifications_kernel_verified": [
+    {
+      "id": "E1",
+      "target": "EffectiveFaltingsCosets.lean:414",
+      "lean_file": "lean/Verify_EffectiveFaltingsCosets_l414.lean",
+      "status": "TRUE_PROVED",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "E2",
+      "target": "SharpMordellConjecture.lean:653 (DiscMordell)",
+      "lean_file": "lean/Verify_SharpMordell_DiscMordell_LowDeg.lean",
+      "status": "NOT_A_BUG_ON_CHECKED_CASE",
+      "note": "Genus 0 proved under explicit degree hypothesis hdeg; genus 1, degree 0 stays open",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "E3",
+      "target": "DedekindConjecture.lean:15 (Compositum)",
+      "lean_file": "lean/Verify_Dedekind_Compositum_CharPos.lean",
+      "status": "GENUINE_CONJECTURE_CONDITIONAL_ON_ARTIN",
+      "note": "Fixed-subspace dimension inequality proved via Grassmann formula; Frobenius reciprocity unformalized",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ]
+}

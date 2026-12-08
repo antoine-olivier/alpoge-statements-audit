@@ -1,0 +1,4 @@
+'SharpMordellConjecture.VerifyDisc.diffHeight_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMordellConjecture.VerifyDisc.conductor_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMordellConjecture.VerifyDisc.discLe_genus_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMordellConjecture.VerifyDisc.discMordell_genus_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
